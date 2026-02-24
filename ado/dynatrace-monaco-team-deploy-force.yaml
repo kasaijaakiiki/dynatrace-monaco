@@ -1,0 +1,59 @@
+####
+# Pipeline      : dynatrace-team-deploy
+# Description   :
+# Author        : Kevin Hoffman
+# Creation Date : 2/13/2024
+# Last Modified : 2/13/2024
+# History       :
+# 20240213 - Initial version for testing ADO deployments. -KAH
+####
+name: dynatrace-monaco-team-deploy-force
+
+trigger: none
+pr: none
+
+parameters:
+  - name: SupportGroup
+    displayName: Support Group Name (No special chars, blanks replaced with underscores)
+    type: string
+  - name: Environment
+    displayName: Dynatrace Environment
+    type: string
+    default: sandbox
+    values:
+      - sandbox
+      - development
+      - nonproduction
+      - production
+      - ALL
+
+variables:
+  - group: "Dynatrace-Monaco"
+
+pool:
+  name: shared-ubuntu-pd-vmss
+
+stages:
+  - ? ${{ if or(eq(parameters.Environment,'sandbox'), eq(parameters.Environment,'XALL')) }}
+    : - template: ./templates/dynatrace-monaco-deploy-team-template.yaml
+        parameters:
+          dynatraceEnvironment: sandbox
+          SupportGroup: ${{ parameters.SupportGroup }}
+
+  - ? ${{ if or(eq(parameters.Environment,'development'), eq(parameters.Environment,'ALL')) }}
+    : - template: ./templates/dynatrace-monaco-deploy-team-template.yaml
+        parameters:
+          dynatraceEnvironment: development
+          SupportGroup: ${{ parameters.SupportGroup }}
+
+  - ? ${{ if or(eq(parameters.Environment,'nonproduction'), eq(parameters.Environment,'ALL')) }}
+    : - template: ./templates/dynatrace-monaco-deploy-team-template.yaml
+        parameters:
+          dynatraceEnvironment: nonproduction
+          SupportGroup: ${{ parameters.SupportGroup }}
+
+  - ? ${{ if or(eq(parameters.Environment,'production'), eq(parameters.Environment,'ALL')) }}
+    : - template: ./templates/dynatrace-monaco-deploy-team-template.yaml
+        parameters:
+          dynatraceEnvironment: production
+          SupportGroup: ${{ parameters.SupportGroup }}
