@@ -1,0 +1,11 @@
+---
+DynatraceEnvironment: sandbox
+Defaults:
+  SupportGroup: Enterprise_Monitoring
+  ApplicationName: EM_Personal_Test_Servers
+  FunctionalArea: Sandbox
+  FunctionalRole: Test_Server
+  LogicalEnvironment: SBX
+Hosts:
+  lmntkmausw2x00.np.kugonza.com:
+    FunctionalRole: Cool_Test_Server

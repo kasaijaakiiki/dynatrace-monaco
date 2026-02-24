@@ -1,0 +1,65 @@
+# Replace: {{ Application_Name }}
+# Replace: {{ Functional_Area }} from metadata
+configs:
+  - id: mz_LE_{{ Application_Name }}_{{ Functional_Area }}
+    type:
+      settings:
+        schema: builtin:management-zones
+        scope: environment
+    config:
+      name: "{{ Application_Name }}: {{ Functional_Area }}"
+      template: "../templates/builtin_management-zones.go.tmpl"
+      skip: false
+      parameters:
+        description: "{{ Application_Name }} {{ Functional_Area }}"
+        rules:
+          type: value
+          value:
+            - enabled: true
+              type: ME
+              entityType: "BROWSER_MONITOR"
+              conditions:
+                - key: "BROWSER_MONITOR_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "FA_{{ Application_Name }}_{{ Functional_Area }}"
+
+            - enabled: true
+              type: ME
+              entityType: "HTTP_MONITOR"
+              conditions:
+                - key: "HTTP_MONITOR_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "FA_{{ Application_Name }}_{{ Functional_Area }}"
+
+            - enabled: true
+              type: ME
+              entityType: "PROCESS_GROUP"
+              conditions:
+                - key: "HOST_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "FA_{{ Application_Name }}_{{ Functional_Area }}"
+              pgToHostPropagation: true
+              pgToServicePropagation: true
+
+            - enabled: true
+              type: ME
+              entityType: "HOST"
+              conditions:
+                - key: "HOST_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "FA_{{ Application_Name }}_{{ Functional_Area }}"
+              hostToPGPropagation: true
+
+    environmentOverrides:
+      - environment: sandbox
+        override:
+          skip: false
+      - environment: development
+        override:
+          skip: false
+      - environment: nonproduction
+        override:
+          skip: true
+      - environment: production
+        override:
+          skip: false

@@ -1,0 +1,13 @@
+---
+DynatraceEnvironment: development
+Defaults:
+    SupportGroup: Enterprise_Monitoring
+    ApplicationName: Operations_Bridge_Manager
+    FunctionalArea: Console_Dev
+    FunctionalRole: Gateway
+    LogicalEnvironment: ADT
+Hosts:
+    lmnomg01094d01.np.kugonza.com: ""
+    lmnomg01094d02.np.kugonza.com: ""
+    lmnomg01094d03.np.kugonza.com: ""
+    lmnomg01094d04.np.kugonza.com: ""

@@ -1,0 +1,47 @@
+---
+DynatraceEnvironment: nonproduction
+Defaults:
+  SupportGroup: Enterprise_Monitoring
+  ApplicationName: Dynatrace
+  FunctionalArea: NonProd
+  FunctionalRole: ActiveGate
+  LogicalEnvironment: QAT
+Hosts:
+  lmndgcause1n10.np.kugonza.com: ""
+  lmndgcause1n11.np.kugonza.com: ""
+  lmndgcause2n10.np.kugonza.com: ""
+  lmndgcause2n11.np.kugonza.com: ""
+  lmndgcausw1n10.np.kugonza.com: ""
+  lmndgcausw1n11.np.kugonza.com: ""
+  lmndgcausw2n10.np.kugonza.com: ""
+  lmndgcausw2n11.np.kugonza.com: ""
+  lmndgcause1n00.np.kugonza.com: ""
+  lmndgcause1n01.np.kugonza.com: ""
+  lmndgcause2n00.np.kugonza.com: ""
+  lmndgcause2n01.np.kugonza.com: ""
+  lmndgcausw1n00.np.kugonza.com: ""
+  lmndgcausw1n01.np.kugonza.com: ""
+  lmndgcausw2n00.np.kugonza.com: ""
+  lmndgcausw2n01.np.kugonza.com: ""
+  lmndgcausw3n00.np.kugonza.com: ""
+  lmndgcausw3n01.np.kugonza.com: ""
+  lmndga01094n00.np.kugonza.com: ""
+  lmndga01094n01.np.kugonza.com: ""
+  lmndge01094n00.np.kugonza.com: ""
+  lmndge01094n01.np.kugonza.com: ""
+  lmndge01094n02.np.kugonza.com: ""
+  lmndge01094n03.np.kugonza.com: ""
+  lmndgs01094n00.np.kugonza.com: ""
+  lmndgs01094n01.np.kugonza.com: ""
+  lmndgc01094n02.np.kugonza.com: ""
+  lmndgc01094n03.np.kugonza.com: ""
+  lmndgs01094n02.np.kugonza.com: ""
+  lmndgs01094n03.np.kugonza.com: ""
+  lmndga01094n02.qa.kugonza.web: ""
+  lmndga01094n03.qa.kugonza.web: ""
+  lmndgs01094n04.qa.kugonza.web: ""
+  lmndgs01094n05.qa.kugonza.web: ""
+  lmndga01094n04.qa.kugonza.web: ""
+  lmndga01094n05.qa.kugonza.web: ""
+  lmndgs01094n06.qa.kugonza.web: ""
+  lmndgs01094n07.qa.kugonza.web: ""

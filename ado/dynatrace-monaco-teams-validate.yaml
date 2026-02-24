@@ -1,0 +1,32 @@
+####
+# Pipeline      : dynatrace-monaco-validate
+# Description   :
+# Author        : Akiiki Kugonza
+# Creation Date : 2/12/2024
+# Last Modified : 2/12/2024
+# History       :
+# 20240212 - Initial version for testing ADO deployments. -KUG
+####
+name: dynatrace-monaco-teams-validate
+
+trigger:
+  branches:
+    exclude:
+      - main
+
+  paths:
+    include:
+      - teams/*/monaco/*
+
+pr: none
+
+variables:
+  - group: "Dynatrace-Monaco"
+
+pool:
+  name: shared-ubuntu-pd-vmss
+
+stages:
+  - template: ./templates/dynatrace-monaco-deploy-template.yaml
+    parameters:
+      dynatraceEnvironment: development

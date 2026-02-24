@@ -1,0 +1,12 @@
+---
+DynatraceEnvironment: nonproduction
+Defaults:
+  SupportGroup: SAP_Basis
+  ApplicationName: Default
+  FunctionalArea: Default
+  FunctionalRole: Default
+  LogicalEnvironment: Default
+Hosts:
+  example001.np.kugonza.com: ""
+  us1di01094s00.spt.np.kugonza.com: ""
+  us1di01094s01.spt.np.kugonza.com: ""

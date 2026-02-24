@@ -1,0 +1,26 @@
+---
+DynatraceEnvironment: nonproduction
+Defaults:
+  SupportGroup: ECM_Content_Platforms
+  ApplicationName: Enterprise_Content_Management
+  FunctionalArea: QAT
+  LogicalEnvironment: QAT
+Hosts:
+  cssecm01094q01-q1.qat.np.kugonza.com:
+    FunctionalRole: CSS
+  cssecm01094q02-q1.qat.np.kugonza.com:
+    FunctionalRole: CSS
+  ldmecm01094q01-q1.qat.np.kugonza.com:
+    FunctionalRole: DMGR
+  lapecm01094q01-q1.qat.np.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094q02-q1.qat.np.kugonza.com:
+    FunctionalRole: IHS
+  lwbecm01094q03-q1.qat.np.kugonza.com:
+    FunctionalRole: IHS
+  lwbecm01094q04-q1.qat.np.kugonza.com:
+    FunctionalRole: IHS
+  sapecm01094q01-q1.qat.np.kugonza.com:
+    FunctionalRole: SAP_Content_Collector
+  sapecm01094q02-q1.qat.np.kugonza.com:
+    FunctionalRole: SAP_Content_Collector

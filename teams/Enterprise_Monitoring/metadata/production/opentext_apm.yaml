@@ -1,0 +1,12 @@
+---
+DynatraceEnvironment: production
+Defaults:
+  SupportGroup: Enterprise_Monitoring
+  ApplicationName: OpenText_APM
+  FunctionalArea: Prod
+  LogicalEnvironment: PRD
+Hosts:
+  lmnapg01094p01.corp.kugonza.com:
+    FunctionalRole: Gateway
+  lmnapg01094p02.corp.kugonza.com:
+    FunctionalRole: Gateway

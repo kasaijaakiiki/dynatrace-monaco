@@ -1,0 +1,40 @@
+---
+DynatraceEnvironment: nonproduction
+Defaults:
+  SupportGroup: ECM_Content_Platforms
+  ApplicationName: Enterprise_Content_Management
+  FunctionalArea: SPT
+  LogicalEnvironment: SPT
+Hosts:
+  cssecm01094s01-s1.spt.np.kugonza.com:
+    FunctionalRole: CSS
+  cssecm01094s02-s1.spt.np.kugonza.com:
+    FunctionalRole: CSS
+  lapecm01094s01-s1.spt.np.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094s02-s1.spt.np.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094s03-s1.spt.np.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094s04-s1.spt.np.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094s05-s1.spt.np.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094s06-s1.spt.np.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094s07-s1.spt.np.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094s08-s1.spt.np.kugonza.com:
+    FunctionalRole: WAS
+  lwbecm01094s02-s1.spt.np.kugonza.com:
+    FunctionalRole: IHS
+  lwbecm01094s03-s1.spt.np.kugonza.com:
+    FunctionalRole: IHS
+  lwbecm01094s04-s1.spt.np.kugonza.com:
+    FunctionalRole: IHS
+  ldmecm01094s01-s1.spt.np.kugonza.com:
+    FunctionalRole: DMGR
+  sapecm01094s01-s1.spt.np.kugonza.com:
+    FunctionalRole: SAP_Content_Collector
+  sapecm01094s02-s1.spt.np.kugonza.com:
+    FunctionalRole: SAP_Content_Collector

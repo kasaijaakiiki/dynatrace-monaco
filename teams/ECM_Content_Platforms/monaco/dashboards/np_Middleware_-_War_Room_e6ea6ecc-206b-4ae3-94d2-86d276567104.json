@@ -1,0 +1,1603 @@
+{
+  "dashboardMetadata": {
+    "dashboardFilter": {
+      "managementZone": null,
+      "timeframe": "-30m"
+    },
+    "hasConsistentColors": false,
+    "name": "{{.name}}",
+    "owner": "kugonza",
+    "popularity": 1,
+    "preset": true,
+    "shared": true,
+    "tilesNameSize": null
+  },
+  "tiles": [
+    {
+      "bounds": {
+        "height": 304,
+        "left": 0,
+        "top": 0,
+        "width": 304
+      },
+      "configured": true,
+      "customName": "Host CPU Usage %",
+      "isAutoRefreshDisabled": false,
+      "metricExpressions": [
+        "resolution=null\u0026(builtin:host.cpu.usage:splitBy(\"dt.entity.host\"):max:sort(value(max,descending)):limit(20)):limit(100):names"
+      ],
+      "name": "Host CPU Usage %",
+      "nameSize": null,
+      "queries": [
+        {
+          "defaultValue": null,
+          "enabled": true,
+          "filterBy": {
+            "criteria": [],
+            "entityAttribute": null,
+            "filter": null,
+            "filterOperator": "AND",
+            "filterType": null,
+            "globalEntity": null,
+            "nestedFilters": [],
+            "relationship": null
+          },
+          "foldTransformation": null,
+          "generatedMetricSelector": null,
+          "id": "A",
+          "limit": null,
+          "metric": "builtin:host.cpu.usage",
+          "metricSelector": null,
+          "rate": "NONE",
+          "sortBy": null,
+          "sortByDimension": null,
+          "spaceAggregation": "MAX",
+          "splitBy": [
+            "dt.entity.host"
+          ],
+          "timeAggregation": null,
+          "timeShift": null
+        }
+      ],
+      "queriesSettings": null,
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "DATA_EXPLORER",
+      "visualConfig": {
+        "axes": {
+          "xAxis": {
+            "displayName": null,
+            "visible": true
+          },
+          "yAxes": [
+            {
+              "defaultAxis": true,
+              "displayName": null,
+              "max": "AUTO",
+              "min": "AUTO",
+              "position": "LEFT",
+              "queryIds": [
+                "A"
+              ],
+              "visible": true
+            }
+          ]
+        },
+        "global": {
+          "hasTrendline": null,
+          "hideLegend": false,
+          "seriesType": null,
+          "theme": null,
+          "threshold": null
+        },
+        "graphChartSettings": null,
+        "heatmapSettings": null,
+        "honeycombSettings": null,
+        "rules": [
+          {
+            "matcher": "A:",
+            "properties": {
+              "alias": null,
+              "color": null,
+              "seriesType": "LINE"
+            },
+            "seriesOverrides": [],
+            "unitTransform": null,
+            "valueFormat": null
+          }
+        ],
+        "singleValueSettings": null,
+        "tableSettings": null,
+        "thresholds": [],
+        "type": "GRAPH_CHART"
+      }
+    },
+    {
+      "bounds": {
+        "height": 304,
+        "left": 0,
+        "top": 304,
+        "width": 304
+      },
+      "configured": true,
+      "customName": "Concurrent Hung Thread Count",
+      "isAutoRefreshDisabled": false,
+      "metricExpressions": [
+        "resolution=null\u0026(ext:custom.jmx.WebSphereLiberty.metric_HungRequestCount_1616791334113:splitBy(\"dt.entity.process_group_instance\"):max:sort(value(max,descending)):limit(20)):limit(100):names"
+      ],
+      "name": "Concurrent Hung Thread Count",
+      "nameSize": null,
+      "queries": [
+        {
+          "defaultValue": null,
+          "enabled": true,
+          "filterBy": {
+            "criteria": [],
+            "entityAttribute": null,
+            "filter": null,
+            "filterOperator": "AND",
+            "filterType": null,
+            "globalEntity": null,
+            "nestedFilters": [],
+            "relationship": null
+          },
+          "foldTransformation": null,
+          "generatedMetricSelector": null,
+          "id": "A",
+          "limit": null,
+          "metric": "ext:custom.jmx.WebSphereLiberty.metric_HungRequestCount_1616791334113",
+          "metricSelector": null,
+          "rate": "NONE",
+          "sortBy": null,
+          "sortByDimension": null,
+          "spaceAggregation": "MAX",
+          "splitBy": [
+            "dt.entity.process_group_instance"
+          ],
+          "timeAggregation": null,
+          "timeShift": null
+        }
+      ],
+      "queriesSettings": null,
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "DATA_EXPLORER",
+      "visualConfig": {
+        "axes": {
+          "xAxis": {
+            "displayName": null,
+            "visible": true
+          },
+          "yAxes": [
+            {
+              "defaultAxis": true,
+              "displayName": null,
+              "max": "AUTO",
+              "min": "AUTO",
+              "position": "LEFT",
+              "queryIds": [
+                "A"
+              ],
+              "visible": true
+            }
+          ]
+        },
+        "global": {
+          "hasTrendline": null,
+          "hideLegend": false,
+          "seriesType": null,
+          "theme": null,
+          "threshold": null
+        },
+        "graphChartSettings": null,
+        "heatmapSettings": null,
+        "honeycombSettings": null,
+        "rules": [
+          {
+            "matcher": "A:",
+            "properties": {
+              "alias": null,
+              "color": null,
+              "seriesType": "LINE"
+            },
+            "seriesOverrides": [],
+            "unitTransform": null,
+            "valueFormat": null
+          }
+        ],
+        "singleValueSettings": null,
+        "tableSettings": null,
+        "thresholds": [],
+        "type": "GRAPH_CHART"
+      }
+    },
+    {
+      "bounds": {
+        "height": 304,
+        "left": 304,
+        "top": 0,
+        "width": 304
+      },
+      "configured": true,
+      "customName": "Host Memory Usage %",
+      "isAutoRefreshDisabled": false,
+      "metricExpressions": [
+        "resolution=null\u0026(builtin:host.mem.usage:filter(and(or(in(\"dt.entity.host\",entitySelector(\"type(host),tag(~\"FunctionalRole:WAS~\")\"))))):splitBy(\"dt.entity.host\"):max:sort(value(max,descending)):limit(20)):limit(100):names"
+      ],
+      "name": "Host Memory Usage %",
+      "nameSize": null,
+      "queries": [
+        {
+          "defaultValue": null,
+          "enabled": true,
+          "filterBy": {
+            "criteria": [],
+            "entityAttribute": null,
+            "filter": null,
+            "filterOperator": "AND",
+            "filterType": null,
+            "globalEntity": null,
+            "nestedFilters": [
+              {
+                "criteria": [
+                  {
+                    "evaluator": "IN",
+                    "matchExactly": null,
+                    "value": "FunctionalRole:WAS"
+                  }
+                ],
+                "entityAttribute": null,
+                "filter": "dt.entity.host",
+                "filterOperator": "OR",
+                "filterType": "TAG",
+                "globalEntity": null,
+                "nestedFilters": [],
+                "relationship": null
+              }
+            ],
+            "relationship": null
+          },
+          "foldTransformation": null,
+          "generatedMetricSelector": null,
+          "id": "A",
+          "limit": null,
+          "metric": "builtin:host.mem.usage",
+          "metricSelector": null,
+          "rate": "NONE",
+          "sortBy": null,
+          "sortByDimension": null,
+          "spaceAggregation": "MAX",
+          "splitBy": [
+            "dt.entity.host"
+          ],
+          "timeAggregation": null,
+          "timeShift": null
+        }
+      ],
+      "queriesSettings": null,
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "DATA_EXPLORER",
+      "visualConfig": {
+        "axes": {
+          "xAxis": {
+            "displayName": null,
+            "visible": true
+          },
+          "yAxes": [
+            {
+              "defaultAxis": true,
+              "displayName": null,
+              "max": "AUTO",
+              "min": "AUTO",
+              "position": "LEFT",
+              "queryIds": [
+                "A"
+              ],
+              "visible": true
+            }
+          ]
+        },
+        "global": {
+          "hasTrendline": null,
+          "hideLegend": false,
+          "seriesType": null,
+          "theme": null,
+          "threshold": null
+        },
+        "graphChartSettings": null,
+        "heatmapSettings": null,
+        "honeycombSettings": null,
+        "rules": [
+          {
+            "matcher": "A:",
+            "properties": {
+              "alias": null,
+              "color": null,
+              "seriesType": "LINE"
+            },
+            "seriesOverrides": [],
+            "unitTransform": null,
+            "valueFormat": null
+          }
+        ],
+        "singleValueSettings": null,
+        "tableSettings": null,
+        "thresholds": [],
+        "type": "GRAPH_CHART"
+      }
+    },
+    {
+      "bounds": {
+        "height": 304,
+        "left": 608,
+        "top": 0,
+        "width": 304
+      },
+      "configured": true,
+      "customName": "WAS Server CPU Usage",
+      "isAutoRefreshDisabled": false,
+      "metricExpressions": [
+        "resolution=null\u0026(builtin:tech.generic.cpu.usage:filter(and(or(in(\"dt.entity.process_group_instance\",entitySelector(\"type(process_group_instance),tag(~\"FunctionalRole:WAS~\")\"))))):splitBy(\"dt.entity.process_group_instance\"):max:sort(value(max,descending)):limit(20)):limit(100):names"
+      ],
+      "name": "WAS Server CPU Usage",
+      "nameSize": null,
+      "queries": [
+        {
+          "defaultValue": null,
+          "enabled": true,
+          "filterBy": {
+            "criteria": [],
+            "entityAttribute": null,
+            "filter": null,
+            "filterOperator": "AND",
+            "filterType": null,
+            "globalEntity": null,
+            "nestedFilters": [
+              {
+                "criteria": [
+                  {
+                    "evaluator": "IN",
+                    "matchExactly": null,
+                    "value": "FunctionalRole:WAS"
+                  }
+                ],
+                "entityAttribute": null,
+                "filter": "dt.entity.process_group_instance",
+                "filterOperator": "OR",
+                "filterType": "TAG",
+                "globalEntity": null,
+                "nestedFilters": [],
+                "relationship": null
+              }
+            ],
+            "relationship": null
+          },
+          "foldTransformation": null,
+          "generatedMetricSelector": null,
+          "id": "A",
+          "limit": null,
+          "metric": "builtin:tech.generic.cpu.usage",
+          "metricSelector": null,
+          "rate": "NONE",
+          "sortBy": null,
+          "sortByDimension": null,
+          "spaceAggregation": "MAX",
+          "splitBy": [
+            "dt.entity.process_group_instance"
+          ],
+          "timeAggregation": null,
+          "timeShift": null
+        }
+      ],
+      "queriesSettings": null,
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "DATA_EXPLORER",
+      "visualConfig": {
+        "axes": {
+          "xAxis": {
+            "displayName": null,
+            "visible": true
+          },
+          "yAxes": [
+            {
+              "defaultAxis": true,
+              "displayName": null,
+              "max": "AUTO",
+              "min": "AUTO",
+              "position": "LEFT",
+              "queryIds": [
+                "A"
+              ],
+              "visible": true
+            }
+          ]
+        },
+        "global": {
+          "hasTrendline": null,
+          "hideLegend": false,
+          "seriesType": null,
+          "theme": null,
+          "threshold": null
+        },
+        "graphChartSettings": null,
+        "heatmapSettings": null,
+        "honeycombSettings": null,
+        "rules": [
+          {
+            "matcher": "A:",
+            "properties": {
+              "alias": null,
+              "color": null,
+              "seriesType": "LINE"
+            },
+            "seriesOverrides": [],
+            "unitTransform": null,
+            "valueFormat": null
+          }
+        ],
+        "singleValueSettings": null,
+        "tableSettings": null,
+        "thresholds": [],
+        "type": "GRAPH_CHART"
+      }
+    },
+    {
+      "bounds": {
+        "height": 304,
+        "left": 912,
+        "top": 0,
+        "width": 304
+      },
+      "configured": true,
+      "customName": "WAS Server Memory Usage",
+      "isAutoRefreshDisabled": false,
+      "metricExpressions": [
+        "resolution=null\u0026(builtin:tech.generic.mem.usage:filter(and(or(in(\"dt.entity.process_group_instance\",entitySelector(\"type(process_group_instance),tag(~\"FunctionalRole:WAS~\")\"))))):splitBy(\"dt.entity.process_group_instance\"):max:sort(value(max,descending)):limit(20)):limit(100):names"
+      ],
+      "name": "WAS Server Memory Usage",
+      "nameSize": null,
+      "queries": [
+        {
+          "defaultValue": null,
+          "enabled": true,
+          "filterBy": {
+            "criteria": [],
+            "entityAttribute": null,
+            "filter": null,
+            "filterOperator": "AND",
+            "filterType": null,
+            "globalEntity": null,
+            "nestedFilters": [
+              {
+                "criteria": [
+                  {
+                    "evaluator": "IN",
+                    "matchExactly": null,
+                    "value": "FunctionalRole:WAS"
+                  }
+                ],
+                "entityAttribute": null,
+                "filter": "dt.entity.process_group_instance",
+                "filterOperator": "OR",
+                "filterType": "TAG",
+                "globalEntity": null,
+                "nestedFilters": [],
+                "relationship": null
+              }
+            ],
+            "relationship": null
+          },
+          "foldTransformation": null,
+          "generatedMetricSelector": null,
+          "id": "A",
+          "limit": null,
+          "metric": "builtin:tech.generic.mem.usage",
+          "metricSelector": null,
+          "rate": "NONE",
+          "sortBy": null,
+          "sortByDimension": null,
+          "spaceAggregation": "MAX",
+          "splitBy": [
+            "dt.entity.process_group_instance"
+          ],
+          "timeAggregation": null,
+          "timeShift": null
+        }
+      ],
+      "queriesSettings": null,
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "DATA_EXPLORER",
+      "visualConfig": {
+        "axes": {
+          "xAxis": {
+            "displayName": null,
+            "visible": true
+          },
+          "yAxes": [
+            {
+              "defaultAxis": true,
+              "displayName": null,
+              "max": "AUTO",
+              "min": "AUTO",
+              "position": "LEFT",
+              "queryIds": [
+                "A"
+              ],
+              "visible": true
+            }
+          ]
+        },
+        "global": {
+          "hasTrendline": null,
+          "hideLegend": false,
+          "seriesType": null,
+          "theme": null,
+          "threshold": null
+        },
+        "graphChartSettings": null,
+        "heatmapSettings": null,
+        "honeycombSettings": null,
+        "rules": [
+          {
+            "matcher": "A:",
+            "properties": {
+              "alias": null,
+              "color": null,
+              "seriesType": "LINE"
+            },
+            "seriesOverrides": [],
+            "unitTransform": null,
+            "valueFormat": null
+          }
+        ],
+        "singleValueSettings": null,
+        "tableSettings": null,
+        "thresholds": [],
+        "type": "GRAPH_CHART"
+      }
+    },
+    {
+      "bounds": {
+        "height": 304,
+        "left": 304,
+        "top": 304,
+        "width": 304
+      },
+      "configured": true,
+      "customName": "JDBC Thread Pool Used (Value)",
+      "isAutoRefreshDisabled": false,
+      "metricExpressions": [
+        "resolution=null\u0026(builtin:tech.websphere.connectionPool.connectionPoolModule.PercentUsed:splitBy(pool):max:sort(value(max,descending)):limit(20)):limit(100):names"
+      ],
+      "name": "JDBC Thread Pool Used (Value)",
+      "nameSize": null,
+      "queries": [
+        {
+          "defaultValue": null,
+          "enabled": true,
+          "filterBy": {
+            "criteria": [],
+            "entityAttribute": null,
+            "filter": null,
+            "filterOperator": "AND",
+            "filterType": null,
+            "globalEntity": null,
+            "nestedFilters": [],
+            "relationship": null
+          },
+          "foldTransformation": null,
+          "generatedMetricSelector": null,
+          "id": "A",
+          "limit": null,
+          "metric": "builtin:tech.websphere.connectionPool.connectionPoolModule.PercentUsed",
+          "metricSelector": null,
+          "rate": "NONE",
+          "sortBy": null,
+          "sortByDimension": null,
+          "spaceAggregation": "MAX",
+          "splitBy": [
+            "pool"
+          ],
+          "timeAggregation": null,
+          "timeShift": null
+        }
+      ],
+      "queriesSettings": null,
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "DATA_EXPLORER",
+      "visualConfig": {
+        "axes": {
+          "xAxis": {
+            "displayName": null,
+            "visible": true
+          },
+          "yAxes": [
+            {
+              "defaultAxis": true,
+              "displayName": null,
+              "max": "AUTO",
+              "min": "AUTO",
+              "position": "LEFT",
+              "queryIds": [
+                "A"
+              ],
+              "visible": true
+            }
+          ]
+        },
+        "global": {
+          "hasTrendline": null,
+          "hideLegend": false,
+          "seriesType": null,
+          "theme": null,
+          "threshold": null
+        },
+        "graphChartSettings": null,
+        "heatmapSettings": null,
+        "honeycombSettings": null,
+        "rules": [
+          {
+            "matcher": "A:",
+            "properties": {
+              "alias": null,
+              "color": null,
+              "seriesType": "LINE"
+            },
+            "seriesOverrides": [],
+            "unitTransform": null,
+            "valueFormat": null
+          }
+        ],
+        "singleValueSettings": null,
+        "tableSettings": null,
+        "thresholds": [],
+        "type": "GRAPH_CHART"
+      }
+    },
+    {
+      "bounds": {
+        "height": 304,
+        "left": 608,
+        "top": 304,
+        "width": 304
+      },
+      "configured": true,
+      "customName": "WAS Server Thread Usage",
+      "isAutoRefreshDisabled": false,
+      "metricExpressions": [
+        "resolution=null\u0026(builtin:tech.websphere.threadPoolModule.ActiveCount:filter(and(or(in(\"dt.entity.process_group_instance\",entitySelector(\"type(process_group_instance),tag(~\"FunctionalRole:WAS~\")\"))),or(eq(pool,WebContainer)))):splitBy(rx_pid,pool):max:sort(value(max,descending)):limit(20)):limit(100):names"
+      ],
+      "name": "WAS Server Thread Usage",
+      "nameSize": null,
+      "queries": [
+        {
+          "defaultValue": null,
+          "enabled": true,
+          "filterBy": {
+            "criteria": [],
+            "entityAttribute": null,
+            "filter": null,
+            "filterOperator": "AND",
+            "filterType": null,
+            "globalEntity": null,
+            "nestedFilters": [
+              {
+                "criteria": [
+                  {
+                    "evaluator": "IN",
+                    "matchExactly": null,
+                    "value": "FunctionalRole:WAS"
+                  }
+                ],
+                "entityAttribute": null,
+                "filter": "dt.entity.process_group_instance",
+                "filterOperator": "OR",
+                "filterType": "TAG",
+                "globalEntity": null,
+                "nestedFilters": [],
+                "relationship": null
+              },
+              {
+                "criteria": [
+                  {
+                    "evaluator": "EQ",
+                    "matchExactly": null,
+                    "value": "WebContainer"
+                  }
+                ],
+                "entityAttribute": null,
+                "filter": "pool",
+                "filterOperator": "OR",
+                "filterType": "DIMENSION",
+                "globalEntity": null,
+                "nestedFilters": [],
+                "relationship": null
+              }
+            ],
+            "relationship": null
+          },
+          "foldTransformation": null,
+          "generatedMetricSelector": null,
+          "id": "A",
+          "limit": null,
+          "metric": "builtin:tech.websphere.threadPoolModule.ActiveCount",
+          "metricSelector": null,
+          "rate": "NONE",
+          "sortBy": null,
+          "sortByDimension": null,
+          "spaceAggregation": "MAX",
+          "splitBy": [
+            "rx_pid",
+            "pool"
+          ],
+          "timeAggregation": null,
+          "timeShift": null
+        }
+      ],
+      "queriesSettings": null,
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "DATA_EXPLORER",
+      "visualConfig": {
+        "axes": {
+          "xAxis": {
+            "displayName": null,
+            "visible": true
+          },
+          "yAxes": [
+            {
+              "defaultAxis": true,
+              "displayName": null,
+              "max": "AUTO",
+              "min": "AUTO",
+              "position": "LEFT",
+              "queryIds": [
+                "A"
+              ],
+              "visible": true
+            }
+          ]
+        },
+        "global": {
+          "hasTrendline": null,
+          "hideLegend": false,
+          "seriesType": null,
+          "theme": null,
+          "threshold": null
+        },
+        "graphChartSettings": null,
+        "heatmapSettings": null,
+        "honeycombSettings": null,
+        "rules": [
+          {
+            "matcher": "A:",
+            "properties": {
+              "alias": null,
+              "color": null,
+              "seriesType": "LINE"
+            },
+            "seriesOverrides": [],
+            "unitTransform": null,
+            "valueFormat": null
+          }
+        ],
+        "singleValueSettings": null,
+        "tableSettings": null,
+        "thresholds": [],
+        "type": "GRAPH_CHART"
+      }
+    },
+    {
+      "bounds": {
+        "height": 304,
+        "left": 912,
+        "top": 304,
+        "width": 304
+      },
+      "configured": true,
+      "customName": "WAS Server GC Collection Time",
+      "isAutoRefreshDisabled": false,
+      "metricExpressions": [
+        "resolution=null\u0026(builtin:tech.jvm.memory.gc.collectionTime:filter(and(or(in(\"dt.entity.process_group_instance\",entitySelector(\"type(process_group_instance),tag(~\"FunctionalRole:WAS~\")\"))))):splitBy(\"dt.entity.process_group_instance\"):value:sort(value(sum,descending)):limit(20)):limit(100):names"
+      ],
+      "name": "WAS Server GC Collection Time",
+      "nameSize": null,
+      "queries": [
+        {
+          "defaultValue": null,
+          "enabled": true,
+          "filterBy": {
+            "criteria": [],
+            "entityAttribute": null,
+            "filter": null,
+            "filterOperator": "AND",
+            "filterType": null,
+            "globalEntity": null,
+            "nestedFilters": [
+              {
+                "criteria": [
+                  {
+                    "evaluator": "IN",
+                    "matchExactly": null,
+                    "value": "FunctionalRole:WAS"
+                  }
+                ],
+                "entityAttribute": null,
+                "filter": "dt.entity.process_group_instance",
+                "filterOperator": "OR",
+                "filterType": "TAG",
+                "globalEntity": null,
+                "nestedFilters": [],
+                "relationship": null
+              }
+            ],
+            "relationship": null
+          },
+          "foldTransformation": null,
+          "generatedMetricSelector": null,
+          "id": "A",
+          "limit": null,
+          "metric": "builtin:tech.jvm.memory.gc.collectionTime",
+          "metricSelector": null,
+          "rate": "NONE",
+          "sortBy": null,
+          "sortByDimension": null,
+          "spaceAggregation": "VALUE",
+          "splitBy": [
+            "dt.entity.process_group_instance"
+          ],
+          "timeAggregation": null,
+          "timeShift": null
+        }
+      ],
+      "queriesSettings": null,
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "DATA_EXPLORER",
+      "visualConfig": {
+        "axes": {
+          "xAxis": {
+            "displayName": null,
+            "visible": true
+          },
+          "yAxes": [
+            {
+              "defaultAxis": true,
+              "displayName": null,
+              "max": "AUTO",
+              "min": "AUTO",
+              "position": "LEFT",
+              "queryIds": [
+                "A"
+              ],
+              "visible": true
+            }
+          ]
+        },
+        "global": {
+          "hasTrendline": null,
+          "hideLegend": false,
+          "seriesType": null,
+          "theme": null,
+          "threshold": null
+        },
+        "graphChartSettings": null,
+        "heatmapSettings": null,
+        "honeycombSettings": null,
+        "rules": [
+          {
+            "matcher": "A:",
+            "properties": {
+              "alias": null,
+              "color": null,
+              "seriesType": "LINE"
+            },
+            "seriesOverrides": [],
+            "unitTransform": null,
+            "valueFormat": null
+          }
+        ],
+        "singleValueSettings": null,
+        "tableSettings": null,
+        "thresholds": [],
+        "type": "GRAPH_CHART"
+      }
+    },
+    {
+      "bounds": {
+        "height": 304,
+        "left": 0,
+        "top": 608,
+        "width": 304
+      },
+      "configured": true,
+      "customName": "Apache Server CPU Load",
+      "isAutoRefreshDisabled": false,
+      "metricExpressions": [
+        "resolution=null\u0026(builtin:tech.generic.cpu.usage:filter(and(or(in(\"dt.entity.process_group_instance\",entitySelector(\"type(process_group_instance),tag(~\"FunctionalRole:IHS~\")\"))))):splitBy(\"dt.entity.process_group_instance\"):max:sort(value(max,descending)):limit(20)):limit(100):names"
+      ],
+      "name": "Apache Server CPU Load",
+      "nameSize": null,
+      "queries": [
+        {
+          "defaultValue": null,
+          "enabled": true,
+          "filterBy": {
+            "criteria": [],
+            "entityAttribute": null,
+            "filter": null,
+            "filterOperator": "AND",
+            "filterType": null,
+            "globalEntity": null,
+            "nestedFilters": [
+              {
+                "criteria": [
+                  {
+                    "evaluator": "IN",
+                    "matchExactly": null,
+                    "value": "FunctionalRole:IHS"
+                  }
+                ],
+                "entityAttribute": null,
+                "filter": "dt.entity.process_group_instance",
+                "filterOperator": "OR",
+                "filterType": "TAG",
+                "globalEntity": null,
+                "nestedFilters": [],
+                "relationship": null
+              }
+            ],
+            "relationship": null
+          },
+          "foldTransformation": null,
+          "generatedMetricSelector": null,
+          "id": "A",
+          "limit": null,
+          "metric": "builtin:tech.generic.cpu.usage",
+          "metricSelector": null,
+          "rate": "NONE",
+          "sortBy": null,
+          "sortByDimension": null,
+          "spaceAggregation": "MAX",
+          "splitBy": [
+            "dt.entity.process_group_instance"
+          ],
+          "timeAggregation": null,
+          "timeShift": null
+        }
+      ],
+      "queriesSettings": null,
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "DATA_EXPLORER",
+      "visualConfig": {
+        "axes": {
+          "xAxis": {
+            "displayName": null,
+            "visible": true
+          },
+          "yAxes": [
+            {
+              "defaultAxis": true,
+              "displayName": null,
+              "max": "AUTO",
+              "min": "AUTO",
+              "position": "LEFT",
+              "queryIds": [
+                "A"
+              ],
+              "visible": true
+            }
+          ]
+        },
+        "global": {
+          "hasTrendline": null,
+          "hideLegend": false,
+          "seriesType": null,
+          "theme": null,
+          "threshold": null
+        },
+        "graphChartSettings": null,
+        "heatmapSettings": null,
+        "honeycombSettings": null,
+        "rules": [
+          {
+            "matcher": "A:",
+            "properties": {
+              "alias": null,
+              "color": null,
+              "seriesType": "LINE"
+            },
+            "seriesOverrides": [],
+            "unitTransform": null,
+            "valueFormat": null
+          }
+        ],
+        "singleValueSettings": null,
+        "tableSettings": null,
+        "thresholds": [],
+        "type": "GRAPH_CHART"
+      }
+    },
+    {
+      "bounds": {
+        "height": 304,
+        "left": 304,
+        "top": 608,
+        "width": 304
+      },
+      "configured": true,
+      "customName": "Apache Server Busy Worker Threads",
+      "isAutoRefreshDisabled": false,
+      "metricExpressions": [
+        "resolution=null\u0026(builtin:tech.webserver.threads.active:filter(and(or(in(\"dt.entity.process_group_instance\",entitySelector(\"type(process_group_instance),tag(~\"FunctionalRole:IHS~\")\"))))):splitBy(\"dt.entity.process_group_instance\"):max:sort(value(max,descending)):limit(20)):limit(100):names"
+      ],
+      "name": "Apache Server Busy Worker Threads",
+      "nameSize": null,
+      "queries": [
+        {
+          "defaultValue": null,
+          "enabled": true,
+          "filterBy": {
+            "criteria": [],
+            "entityAttribute": null,
+            "filter": null,
+            "filterOperator": "AND",
+            "filterType": null,
+            "globalEntity": null,
+            "nestedFilters": [
+              {
+                "criteria": [
+                  {
+                    "evaluator": "IN",
+                    "matchExactly": null,
+                    "value": "FunctionalRole:IHS"
+                  }
+                ],
+                "entityAttribute": null,
+                "filter": "dt.entity.process_group_instance",
+                "filterOperator": "OR",
+                "filterType": "TAG",
+                "globalEntity": null,
+                "nestedFilters": [],
+                "relationship": null
+              }
+            ],
+            "relationship": null
+          },
+          "foldTransformation": null,
+          "generatedMetricSelector": null,
+          "id": "A",
+          "limit": null,
+          "metric": "builtin:tech.webserver.threads.active",
+          "metricSelector": null,
+          "rate": "NONE",
+          "sortBy": null,
+          "sortByDimension": null,
+          "spaceAggregation": "MAX",
+          "splitBy": [
+            "dt.entity.process_group_instance"
+          ],
+          "timeAggregation": null,
+          "timeShift": null
+        }
+      ],
+      "queriesSettings": null,
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "DATA_EXPLORER",
+      "visualConfig": {
+        "axes": {
+          "xAxis": {
+            "displayName": null,
+            "visible": true
+          },
+          "yAxes": [
+            {
+              "defaultAxis": true,
+              "displayName": null,
+              "max": "AUTO",
+              "min": "AUTO",
+              "position": "LEFT",
+              "queryIds": [
+                "A"
+              ],
+              "visible": true
+            }
+          ]
+        },
+        "global": {
+          "hasTrendline": null,
+          "hideLegend": false,
+          "seriesType": null,
+          "theme": null,
+          "threshold": null
+        },
+        "graphChartSettings": null,
+        "heatmapSettings": null,
+        "honeycombSettings": null,
+        "rules": [
+          {
+            "matcher": "A:",
+            "properties": {
+              "alias": null,
+              "color": null,
+              "seriesType": "LINE"
+            },
+            "seriesOverrides": [],
+            "unitTransform": null,
+            "valueFormat": null
+          }
+        ],
+        "singleValueSettings": null,
+        "tableSettings": null,
+        "thresholds": [],
+        "type": "GRAPH_CHART"
+      }
+    },
+    {
+      "bounds": {
+        "height": 304,
+        "left": 608,
+        "top": 608,
+        "width": 304
+      },
+      "configured": true,
+      "customName": "Apache Server Web requests",
+      "isAutoRefreshDisabled": false,
+      "metricExpressions": [
+        "resolution=null\u0026(builtin:tech.webserver.requests:splitBy(\"dt.entity.process_group_instance\"):avg:sort(value(avg,descending)):limit(20)):limit(100):names"
+      ],
+      "name": "Apache Server Web requests",
+      "nameSize": null,
+      "queries": [
+        {
+          "defaultValue": null,
+          "enabled": true,
+          "filterBy": {
+            "criteria": [],
+            "entityAttribute": null,
+            "filter": null,
+            "filterOperator": "AND",
+            "filterType": null,
+            "globalEntity": null,
+            "nestedFilters": [],
+            "relationship": null
+          },
+          "foldTransformation": null,
+          "generatedMetricSelector": null,
+          "id": "A",
+          "limit": null,
+          "metric": "builtin:tech.webserver.requests",
+          "metricSelector": null,
+          "rate": "NONE",
+          "sortBy": null,
+          "sortByDimension": null,
+          "spaceAggregation": "AVG",
+          "splitBy": [
+            "dt.entity.process_group_instance"
+          ],
+          "timeAggregation": null,
+          "timeShift": null
+        }
+      ],
+      "queriesSettings": null,
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "DATA_EXPLORER",
+      "visualConfig": {
+        "axes": {
+          "xAxis": {
+            "displayName": null,
+            "visible": true
+          },
+          "yAxes": [
+            {
+              "defaultAxis": true,
+              "displayName": null,
+              "max": "AUTO",
+              "min": "AUTO",
+              "position": "LEFT",
+              "queryIds": [
+                "A"
+              ],
+              "visible": true
+            }
+          ]
+        },
+        "global": {
+          "hasTrendline": null,
+          "hideLegend": false,
+          "seriesType": null,
+          "theme": null,
+          "threshold": null
+        },
+        "graphChartSettings": null,
+        "heatmapSettings": null,
+        "honeycombSettings": null,
+        "rules": [
+          {
+            "matcher": "A:",
+            "properties": {
+              "alias": null,
+              "color": null,
+              "seriesType": "LINE"
+            },
+            "seriesOverrides": [],
+            "unitTransform": null,
+            "valueFormat": null
+          }
+        ],
+        "singleValueSettings": null,
+        "tableSettings": null,
+        "thresholds": [],
+        "type": "GRAPH_CHART"
+      }
+    },
+    {
+      "bounds": {
+        "height": 304,
+        "left": 1216,
+        "top": 304,
+        "width": 304
+      },
+      "chartVisible": true,
+      "configured": true,
+      "filterConfig": null,
+      "isAutoRefreshDisabled": false,
+      "name": "Service health",
+      "nameSize": null,
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "SERVICES"
+    },
+    {
+      "bounds": {
+        "height": 304,
+        "left": 1216,
+        "top": 0,
+        "width": 304
+      },
+      "chartVisible": true,
+      "configured": true,
+      "filterConfig": null,
+      "isAutoRefreshDisabled": false,
+      "name": "Host health",
+      "nameSize": null,
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "HOSTS"
+    },
+    {
+      "bounds": {
+        "height": 304,
+        "left": 912,
+        "top": 608,
+        "width": 304
+      },
+      "configured": true,
+      "customName": "Data explorer results",
+      "isAutoRefreshDisabled": false,
+      "metricExpressions": [
+        "resolution=null\u0026(builtin:tech.websphere.connectionPool.connectionPoolModule.PercentUsed:splitBy(pool,\"dt.entity.process_group_instance\"):sort(value(auto,descending)):limit(100)):limit(100):names"
+      ],
+      "name": "JDBC Connection Pool Usage",
+      "nameSize": null,
+      "queries": [
+        {
+          "defaultValue": null,
+          "enabled": true,
+          "filterBy": {
+            "criteria": [],
+            "entityAttribute": null,
+            "filter": null,
+            "filterOperator": null,
+            "filterType": null,
+            "globalEntity": null,
+            "nestedFilters": [],
+            "relationship": null
+          },
+          "foldTransformation": null,
+          "generatedMetricSelector": null,
+          "id": "A",
+          "limit": 100,
+          "metric": "builtin:tech.websphere.connectionPool.connectionPoolModule.PercentUsed",
+          "metricSelector": null,
+          "rate": "NONE",
+          "sortBy": "DESC",
+          "sortByDimension": null,
+          "spaceAggregation": "AUTO",
+          "splitBy": [
+            "pool",
+            "dt.entity.process_group_instance"
+          ],
+          "timeAggregation": "DEFAULT",
+          "timeShift": null
+        }
+      ],
+      "queriesSettings": {
+        "foldAggregation": null,
+        "foldTransformation": null,
+        "resolution": ""
+      },
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "DATA_EXPLORER",
+      "visualConfig": {
+        "axes": {
+          "xAxis": {
+            "displayName": "",
+            "visible": true
+          },
+          "yAxes": [
+            {
+              "defaultAxis": true,
+              "displayName": "",
+              "max": "AUTO",
+              "min": "AUTO",
+              "position": "LEFT",
+              "queryIds": [
+                "A"
+              ],
+              "visible": true
+            }
+          ]
+        },
+        "global": {
+          "hasTrendline": null,
+          "hideLegend": false,
+          "seriesType": null,
+          "theme": null,
+          "threshold": null
+        },
+        "graphChartSettings": {
+          "connectNulls": false
+        },
+        "heatmapSettings": {
+          "showLabels": null,
+          "xAxisBuckets": null,
+          "yAxis": "VALUE",
+          "yAxisBuckets": null
+        },
+        "honeycombSettings": {
+          "showHive": true,
+          "showLabels": false,
+          "showLegend": true
+        },
+        "rules": [
+          {
+            "matcher": "A:",
+            "properties": {
+              "alias": null,
+              "color": "DEFAULT",
+              "seriesType": null
+            },
+            "seriesOverrides": [],
+            "unitTransform": null,
+            "valueFormat": null
+          }
+        ],
+        "singleValueSettings": null,
+        "tableSettings": {
+          "hiddenColumns": [],
+          "isThresholdBackgroundAppliedToCell": false
+        },
+        "thresholds": [
+          {
+            "axisTarget": "LEFT",
+            "columnId": null,
+            "queryId": "",
+            "rules": [
+              {
+                "color": "#7dc540",
+                "value": null
+              },
+              {
+                "color": "#f5d30f",
+                "value": null
+              },
+              {
+                "color": "#dc172a",
+                "value": null
+              }
+            ],
+            "visible": true
+          }
+        ],
+        "type": "GRAPH_CHART"
+      }
+    },
+    {
+      "bounds": {
+        "height": 266,
+        "left": 1216,
+        "top": 608,
+        "width": 304
+      },
+      "configured": true,
+      "entitySelector": null,
+      "isAutoRefreshDisabled": false,
+      "name": "Problems",
+      "nameSize": null,
+      "problemSelector": "problemFilterNames.equals(\"Enterprise Middleware Technologies\")",
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "OPEN_PROBLEMS",
+      "useBackgroundColor": null
+    },
+    {
+      "bounds": {
+        "height": 304,
+        "left": 0,
+        "top": 912,
+        "width": 304
+      },
+      "configured": true,
+      "customName": "Data explorer results",
+      "isAutoRefreshDisabled": false,
+      "metricExpressions": [
+        "resolution=null\u0026(builtin:service.dbChildCallTime:splitBy(\"dt.entity.service\"):max:sort(value(max,descending)):limit(20)):limit(100):names"
+      ],
+      "name": "Database Calls",
+      "nameSize": null,
+      "queries": [
+        {
+          "defaultValue": null,
+          "enabled": true,
+          "filterBy": {
+            "criteria": [],
+            "entityAttribute": null,
+            "filter": null,
+            "filterOperator": null,
+            "filterType": null,
+            "globalEntity": null,
+            "nestedFilters": [],
+            "relationship": null
+          },
+          "foldTransformation": null,
+          "generatedMetricSelector": null,
+          "id": "A",
+          "limit": 20,
+          "metric": "builtin:service.dbChildCallTime",
+          "metricSelector": null,
+          "rate": "NONE",
+          "sortBy": "DESC",
+          "sortByDimension": null,
+          "spaceAggregation": "MAX",
+          "splitBy": [
+            "dt.entity.service"
+          ],
+          "timeAggregation": "DEFAULT",
+          "timeShift": null
+        }
+      ],
+      "queriesSettings": {
+        "foldAggregation": null,
+        "foldTransformation": null,
+        "resolution": ""
+      },
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "DATA_EXPLORER",
+      "visualConfig": {
+        "axes": {
+          "xAxis": {
+            "displayName": "",
+            "visible": true
+          },
+          "yAxes": [
+            {
+              "defaultAxis": true,
+              "displayName": "",
+              "max": "AUTO",
+              "min": "AUTO",
+              "position": "LEFT",
+              "queryIds": [
+                "A"
+              ],
+              "visible": true
+            }
+          ]
+        },
+        "global": {
+          "hasTrendline": null,
+          "hideLegend": false,
+          "seriesType": null,
+          "theme": null,
+          "threshold": null
+        },
+        "graphChartSettings": {
+          "connectNulls": false
+        },
+        "heatmapSettings": {
+          "showLabels": false,
+          "xAxisBuckets": null,
+          "yAxis": "VALUE",
+          "yAxisBuckets": null
+        },
+        "honeycombSettings": {
+          "showHive": true,
+          "showLabels": false,
+          "showLegend": true
+        },
+        "rules": [
+          {
+            "matcher": "A:",
+            "properties": {
+              "alias": null,
+              "color": "DEFAULT",
+              "seriesType": null
+            },
+            "seriesOverrides": [],
+            "unitTransform": null,
+            "valueFormat": null
+          }
+        ],
+        "singleValueSettings": null,
+        "tableSettings": {
+          "hiddenColumns": [],
+          "isThresholdBackgroundAppliedToCell": false
+        },
+        "thresholds": [
+          {
+            "axisTarget": "LEFT",
+            "columnId": null,
+            "queryId": "",
+            "rules": [
+              {
+                "color": "#7dc540",
+                "value": null
+              },
+              {
+                "color": "#f5d30f",
+                "value": null
+              },
+              {
+                "color": "#dc172a",
+                "value": null
+              }
+            ],
+            "visible": true
+          }
+        ],
+        "type": "GRAPH_CHART"
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+manifestVersion: 1.0
+
+projects:
+  - name: Middleware_Technologies
+    path: .
+    type: grouping
+
+environmentGroups:
+  - name: sandbox
+    environments:
+      - name: sandbox
+        url:
+          value: https://oud79081.live.dynatrace.com/
+        auth:
+          token:
+            type: environment
+            name: DT_API_TOKEN_sandbox
+
+  - name: development
+    environments:
+      - name: development
+        url:
+          value: https://sxz67431.live.dynatrace.com/
+        auth:
+          token:
+            type: environment
+            name: DT_API_TOKEN_development
+
+  - name: nonproduction
+    environments:
+      - name: nonproduction
+        url:
+          value: https://trz08236.live.dynatrace.com/
+        auth:
+          token:
+            type: environment
+            name: DT_API_TOKEN_nonproduction
+
+  - name: production
+    environments:
+      - name: production
+        url:
+          value: https://yhh02804.live.dynatrace.com/
+        auth:
+          token:
+            type: environment
+            name: DT_API_TOKEN_production

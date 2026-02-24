@@ -1,0 +1,76 @@
+# Comment
+configs:
+  - id: mz_LE_Enterprise_Content_Management_QAT
+    type:
+      settings:
+        schema: builtin:management-zones
+        scope: environment
+    config:
+      name: "Enterprise_Content_Management: QAT"
+      template: "../templates/builtin_management-zones.go.tmpl"
+      skip: false
+      parameters:
+        description: "Enterprise_Content_Management Application"
+        rules:
+          type: value
+          value:
+            - enabled: true
+              type: ME
+              entityType: "BROWSER_MONITOR"
+              conditions:
+                - key: "BROWSER_MONITOR_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "FA_Enterprise_Content_Management_QAT"
+                - key: "BROWSER_MONITOR_TAGS"
+                  operator: "EQUALS"
+                  tag: "LogicalEnvironment:QAT"
+
+            - enabled: true
+              type: ME
+              entityType: "HTTP_MONITOR"
+              conditions:
+                - key: "HTTP_MONITOR_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "FA_Enterprise_Content_Management_QAT"
+                - key: "HTTP_MONITOR_TAGS"
+                  operator: "EQUALS"
+                  tag: "LogicalEnvironment:QAT"
+
+            - enabled: true
+              type: ME
+              entityType: "PROCESS_GROUP"
+              conditions:
+                - key: "HOST_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "FA_Enterprise_Content_Management_QAT"
+                - key: "HOST_TAGS"
+                  operator: "EQUALS"
+                  tag: "LogicalEnvironment:QAT"
+              pgToHostPropagation: true
+              pgToServicePropagation: true
+
+            - enabled: true
+              type: ME
+              entityType: "HOST"
+              conditions:
+                - key: "HOST_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "FA_Enterprise_Content_Management_QAT"
+                - key: "HOST_TAGS"
+                  operator: "EQUALS"
+                  tag: "LogicalEnvironment:QAT"
+              hostToPGPropagation: true
+
+    environmentOverrides:
+      - environment: sandbox
+        override:
+          skip: false
+      - environment: development
+        override:
+          skip: false
+      - environment: nonproduction
+        override:
+          skip: false
+      - environment: production
+        override:
+          skip: true

@@ -1,0 +1,920 @@
+{
+  "items": [
+    {
+      "schemaId": "builtin:monitored-technologies.php",
+      "displayName": "PHP",
+      "latestSchemaVersion": "0.0.3"
+    },
+    {
+      "schemaId": "builtin:synthetic.http.assigned-applications",
+      "displayName": "Assign synthetic monitor to applications",
+      "latestSchemaVersion": "1.1.1"
+    },
+    {
+      "schemaId": "builtin:rum.web.custom-errors",
+      "displayName": "Custom errors",
+      "latestSchemaVersion": "1.0.2"
+    },
+    {
+      "schemaId": "builtin:activegate-token",
+      "displayName": "Network security",
+      "latestSchemaVersion": "1.1"
+    },
+    {
+      "schemaId": "builtin:anomaly-detection.metric-events",
+      "displayName": "Metric events",
+      "latestSchemaVersion": "1.0.14"
+    },
+    {
+      "schemaId": "builtin:rum.web.rum-javascript-updates",
+      "displayName": "RUM JavaScript updates",
+      "latestSchemaVersion": "1.0.4"
+    },
+    {
+      "schemaId": "builtin:user-action-custom-metrics",
+      "displayName": "User action custom metrics",
+      "latestSchemaVersion": "1"
+    },
+    {
+      "schemaId": "builtin:process-group.simple-detection-rule",
+      "displayName": "Simple detection rules",
+      "latestSchemaVersion": "1.0.4"
+    },
+    {
+      "schemaId": "builtin:anomaly-detection.rum-mobile",
+      "displayName": "Anomaly detection for mobile applications",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:alerting.connectivity-alerts",
+      "displayName": "Connectivity alerts",
+      "latestSchemaVersion": "1"
+    },
+    {
+      "schemaId": "builtin:anomaly-detection.rum-custom-crash-rate-increase",
+      "displayName": "Crash rate increase settings for custom applications",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:rum.mobile.enablement",
+      "displayName": "Enablement and cost control",
+      "latestSchemaVersion": "2"
+    },
+    {
+      "schemaId": "builtin:metric.metadata",
+      "displayName": "Metric metadata",
+      "latestSchemaVersion": "4.25"
+    },
+    {
+      "schemaId": "builtin:user-settings",
+      "displayName": "User Settings",
+      "latestSchemaVersion": "1.1.3"
+    },
+    {
+      "schemaId": "builtin:failure-detection.environment.parameters",
+      "displayName": "Failure detection parameters",
+      "latestSchemaVersion": "1.0.3"
+    },
+    {
+      "schemaId": "builtin:preferences.privacy",
+      "displayName": "End users' data privacy",
+      "latestSchemaVersion": "3.0.5"
+    },
+    {
+      "schemaId": "builtin:anomaly-detection.kubernetes.node",
+      "displayName": "Kubernetes node anomaly detection",
+      "latestSchemaVersion": "1.2.2"
+    },
+    {
+      "schemaId": "builtin:rum.host-headers",
+      "displayName": "Identify host names",
+      "latestSchemaVersion": "1.0.2"
+    },
+    {
+      "schemaId": "builtin:anomaly-detection.kubernetes.workload",
+      "displayName": "Kubernetes workload anomaly detection",
+      "latestSchemaVersion": "1.8"
+    },
+    {
+      "schemaId": "builtin:rum.web.request-errors",
+      "displayName": "Request errors",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:bizevents-processing-buckets.rule",
+      "displayName": "Business event bucket assignment",
+      "latestSchemaVersion": "1.0.3"
+    },
+    {
+      "schemaId": "builtin:virtualization.vmware",
+      "displayName": "VMware",
+      "latestSchemaVersion": "0.0.5"
+    },
+    {
+      "schemaId": "builtin:rum.custom.name",
+      "displayName": "Application name and type",
+      "latestSchemaVersion": "1.1.7"
+    },
+    {
+      "schemaId": "builtin:synthetic.browser.name",
+      "displayName": "Monitor name",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:anomaly-detection.databases",
+      "displayName": "Anomaly detection for databases",
+      "latestSchemaVersion": "0.0.16"
+    },
+    {
+      "schemaId": "builtin:anomaly-detection.kubernetes.pvc",
+      "displayName": "Kubernetes persistent volume claim anomaly detection",
+      "latestSchemaVersion": "1"
+    },
+    {
+      "schemaId": "builtin:tags.auto-tagging",
+      "displayName": "Automatically applied tags",
+      "latestSchemaVersion": "1.0.11"
+    },
+    {
+      "schemaId": "builtin:deployment.activegate.updates",
+      "displayName": "ActiveGate updates",
+      "latestSchemaVersion": "1"
+    },
+    {
+      "schemaId": "builtin:synthetic.browser.outage-handling",
+      "displayName": "Outage handling",
+      "latestSchemaVersion": "1.3.2"
+    },
+    {
+      "schemaId": "builtin:service-detection.full-web-request",
+      "displayName": "Service detection rules for Full Web Requests",
+      "latestSchemaVersion": "2.1.12"
+    },
+    {
+      "schemaId": "builtin:container.built-in-monitoring-rule",
+      "displayName": "Built-in container monitoring rules",
+      "latestSchemaVersion": "0.0.2"
+    },
+    {
+      "schemaId": "builtin:rum.mobile.request-errors",
+      "displayName": "Request errors",
+      "latestSchemaVersion": "1.0.2"
+    },
+    {
+      "schemaId": "builtin:bizevents-processing-pipelines.rule",
+      "displayName": "Business event processing",
+      "latestSchemaVersion": "1.0.6"
+    },
+    {
+      "schemaId": "builtin:host.monitoring",
+      "displayName": "Monitoring",
+      "latestSchemaVersion": "1.2"
+    },
+    {
+      "schemaId": "builtin:tokens.token-settings",
+      "displayName": "Access tokens",
+      "latestSchemaVersion": "2.0.2"
+    },
+    {
+      "schemaId": "builtin:service-detection.external-web-service",
+      "displayName": "Service detection rules for External Web Services",
+      "latestSchemaVersion": "2.1.8"
+    },
+    {
+      "schemaId": "builtin:logmonitoring.log-events",
+      "displayName": "Log events",
+      "latestSchemaVersion": "3.2.3"
+    },
+    {
+      "schemaId": "builtin:logmonitoring.log-custom-attributes",
+      "displayName": "Log custom attributes",
+      "latestSchemaVersion": "1.0.10"
+    },
+    {
+      "schemaId": "builtin:span-entry-points",
+      "displayName": "Span entry points",
+      "latestSchemaVersion": "0.1.16"
+    },
+    {
+      "schemaId": "builtin:monitoredentities.generic.relation",
+      "displayName": "Generic relationships",
+      "latestSchemaVersion": "1.0.34"
+    },
+    {
+      "schemaId": "builtin:metric.query",
+      "displayName": "Metric query",
+      "latestSchemaVersion": "4.0.2"
+    },
+    {
+      "schemaId": "builtin:rum.mobile.key-performance-metrics",
+      "displayName": "Apdex configuration",
+      "latestSchemaVersion": "1.1.6"
+    },
+    {
+      "schemaId": "builtin:rum.processgroup",
+      "displayName": "Real User Monitoring for process group",
+      "latestSchemaVersion": "2.0.1"
+    },
+    {
+      "schemaId": "builtin:networkzones",
+      "displayName": "Network zones settings",
+      "latestSchemaVersion": "1.0.2"
+    },
+    {
+      "schemaId": "builtin:deployment.oneagent.updates",
+      "displayName": "OneAgent updates",
+      "latestSchemaVersion": "1.0.2"
+    },
+    {
+      "schemaId": "builtin:resource-attribute",
+      "displayName": "Resource attributes",
+      "latestSchemaVersion": "1.0.26"
+    },
+    {
+      "schemaId": "builtin:mainframe.txstartfilters",
+      "displayName": "Transaction start filters",
+      "latestSchemaVersion": "1.2"
+    },
+    {
+      "schemaId": "builtin:dashboards.presets",
+      "displayName": "Preset settings",
+      "latestSchemaVersion": "0.9.13"
+    },
+    {
+      "schemaId": "builtin:rum.user-experience-score",
+      "displayName": "User experience score",
+      "latestSchemaVersion": "1.0.3"
+    },
+    {
+      "schemaId": "builtin:container.technology",
+      "displayName": "Container monitoring",
+      "latestSchemaVersion": "1.0.7"
+    },
+    {
+      "schemaId": "builtin:management-zones",
+      "displayName": "Management zones settings",
+      "latestSchemaVersion": "1.0.5"
+    },
+    {
+      "schemaId": "builtin:dashboards.image.allowlist",
+      "displayName": "Allowed URL pattern rules",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:monitored-technologies.nginx",
+      "displayName": "Nginx",
+      "latestSchemaVersion": "0.0.1"
+    },
+    {
+      "schemaId": "builtin:custom-metrics",
+      "displayName": "User session custom metrics",
+      "latestSchemaVersion": "1.0.7"
+    },
+    {
+      "schemaId": "builtin:bizevents-processing-metrics.rule",
+      "displayName": "Business event metric extraction",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:problem.notifications",
+      "displayName": "Problem notifications",
+      "latestSchemaVersion": "1.4.8"
+    },
+    {
+      "schemaId": "builtin:apis.detection-rules",
+      "displayName": "API detection rules",
+      "latestSchemaVersion": "3.1.2"
+    },
+    {
+      "schemaId": "builtin:exclude.network.traffic",
+      "displayName": "Exclude network traffic",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:alerting.maintenance-window",
+      "displayName": "Maintenance windows",
+      "latestSchemaVersion": "2.14.2"
+    },
+    {
+      "schemaId": "builtin:os-services-monitoring",
+      "displayName": "OS services monitoring",
+      "latestSchemaVersion": "1.1.4"
+    },
+    {
+      "schemaId": "builtin:container.monitoring-rule",
+      "displayName": "Container monitoring rules",
+      "latestSchemaVersion": "0.0.1"
+    },
+    {
+      "schemaId": "builtin:rum.ip-mappings",
+      "displayName": "Map IP addresses to locations",
+      "latestSchemaVersion": "1.1.1"
+    },
+    {
+      "schemaId": "builtin:eec.local",
+      "displayName": "Extension Execution Controller",
+      "latestSchemaVersion": "0.0.3"
+    },
+    {
+      "schemaId": "builtin:deployment.management.update-windows",
+      "displayName": "Maintenance windows for OneAgent updates",
+      "latestSchemaVersion": "0.63.2"
+    },
+    {
+      "schemaId": "builtin:dashboards.general",
+      "displayName": "General settings",
+      "latestSchemaVersion": "1.0.16"
+    },
+    {
+      "schemaId": "builtin:monitoring.slo",
+      "displayName": "Service-level objective definitions",
+      "latestSchemaVersion": "6.0.11"
+    },
+    {
+      "schemaId": "builtin:eula-settings",
+      "displayName": "Terms of use",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:synthetic.http.name",
+      "displayName": "Monitor name",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:process-visibility",
+      "displayName": "Process instance snapshots",
+      "latestSchemaVersion": "1"
+    },
+    {
+      "schemaId": "builtin:anomaly-detection.services",
+      "displayName": "Anomaly detection for services",
+      "latestSchemaVersion": "0.0.17"
+    },
+    {
+      "schemaId": "builtin:service-detection.full-web-service",
+      "displayName": "Service detection rules for Full Web Services",
+      "latestSchemaVersion": "2.1.12"
+    },
+    {
+      "schemaId": "builtin:monitored-technologies.iis",
+      "displayName": "IIS",
+      "latestSchemaVersion": "0.0.1"
+    },
+    {
+      "schemaId": "builtin:anomaly-detection.kubernetes.namespace",
+      "displayName": "Kubernetes namespace anomaly detection",
+      "latestSchemaVersion": "1.1"
+    },
+    {
+      "schemaId": "builtin:monitored-technologies.nodejs",
+      "displayName": "Node.js",
+      "latestSchemaVersion": "0.0.1"
+    },
+    {
+      "schemaId": "builtin:rum.mobile.name",
+      "displayName": "Application name",
+      "latestSchemaVersion": "1.1.7"
+    },
+    {
+      "schemaId": "builtin:rum.mobile.beacon-endpoint",
+      "displayName": "Beacon endpoint settings",
+      "latestSchemaVersion": "1.1.6"
+    },
+    {
+      "schemaId": "builtin:monitored-technologies.open-tracing-native",
+      "displayName": "Envoy",
+      "latestSchemaVersion": "0.0.2"
+    },
+    {
+      "schemaId": "builtin:oneagent.features",
+      "displayName": "OneAgent features",
+      "latestSchemaVersion": "1.5.7"
+    },
+    {
+      "schemaId": "builtin:rum.web.ipaddress-exclusion",
+      "displayName": "Exclude IP addresses from monitoring",
+      "latestSchemaVersion": "6"
+    },
+    {
+      "schemaId": "builtin:rum.web.name",
+      "displayName": "Application name",
+      "latestSchemaVersion": "1.0.2"
+    },
+    {
+      "schemaId": "builtin:rum.web.resource-cleanup-rules",
+      "displayName": "Resource URL cleanup rules",
+      "latestSchemaVersion": "1.0.6"
+    },
+    {
+      "schemaId": "builtin:deployment.oneagent.default-version",
+      "displayName": "OneAgent default version",
+      "latestSchemaVersion": "1.0.2"
+    },
+    {
+      "schemaId": "builtin:rum.mobile.privacy",
+      "displayName": "Privacy settings",
+      "latestSchemaVersion": "1.1.7"
+    },
+    {
+      "schemaId": "builtin:process-group.detection-flags",
+      "displayName": "Built-in detection rules",
+      "latestSchemaVersion": "0.0.8"
+    },
+    {
+      "schemaId": "builtin:logmonitoring.sensitive-data-masking-settings",
+      "displayName": "Sensitive data masking",
+      "latestSchemaVersion": "1"
+    },
+    {
+      "schemaId": "builtin:ibmmq.queue-sharing-group",
+      "displayName": "IBM MQ queue sharing groups",
+      "latestSchemaVersion": "0.0.6"
+    },
+    {
+      "schemaId": "builtin:host.process-groups.monitoring-state",
+      "displayName": "Process group monitoring",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:span-capturing",
+      "displayName": "Span capturing",
+      "latestSchemaVersion": "0.1.15"
+    },
+    {
+      "schemaId": "builtin:monitoredentities.generic.type",
+      "displayName": "Generic types",
+      "latestSchemaVersion": "1.0.76"
+    },
+    {
+      "schemaId": "builtin:synthetic.synthetic-availability-settings",
+      "displayName": "Synthetic availability",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:logmonitoring.log-buckets-rules",
+      "displayName": "Log buckets",
+      "latestSchemaVersion": "1.0.4"
+    },
+    {
+      "schemaId": "builtin:process.process-monitoring",
+      "displayName": "Process group monitoring",
+      "latestSchemaVersion": "0.2"
+    },
+    {
+      "schemaId": "builtin:process-group.advanced-detection-rule",
+      "displayName": "Advanced detection rules",
+      "latestSchemaVersion": "0.0.5"
+    },
+    {
+      "schemaId": "builtin:rum.provider-breakdown",
+      "displayName": "Provider breakdown",
+      "latestSchemaVersion": "1.0.6"
+    },
+    {
+      "schemaId": "builtin:logmonitoring.schemaless-log-metric",
+      "displayName": "Log metrics",
+      "latestSchemaVersion": "8.0.47"
+    },
+    {
+      "schemaId": "builtin:logmonitoring.custom-log-source-settings",
+      "displayName": "Custom log source configuration",
+      "latestSchemaVersion": "1.0.3"
+    },
+    {
+      "schemaId": "builtin:monitored-technologies.java",
+      "displayName": "Java",
+      "latestSchemaVersion": "0.0.1"
+    },
+    {
+      "schemaId": "builtin:rum.web.xhr-exclusion",
+      "displayName": "Exclude XHR requests from monitoring",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:ownership.config",
+      "displayName": "Configure ownership",
+      "latestSchemaVersion": "1.0.2"
+    },
+    {
+      "schemaId": "builtin:service-detection.external-web-request",
+      "displayName": "Service detection rules for External Web Requests",
+      "latestSchemaVersion": "2.1.12"
+    },
+    {
+      "schemaId": "builtin:rum.web.enablement",
+      "displayName": "Enablement and cost control",
+      "latestSchemaVersion": "1.0.6"
+    },
+    {
+      "schemaId": "builtin:processavailability",
+      "displayName": "Process availability",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:process-group.monitoring.state",
+      "displayName": "Process group monitoring",
+      "latestSchemaVersion": "0.4"
+    },
+    {
+      "schemaId": "builtin:process.built-in-process-monitoring-rule",
+      "displayName": "Built-in process monitoring rules",
+      "latestSchemaVersion": "0.4.1"
+    },
+    {
+      "schemaId": "builtin:monitored-technologies.dotnet",
+      "displayName": ".NET",
+      "latestSchemaVersion": "0.0.1"
+    },
+    {
+      "schemaId": "builtin:anomaly-detection.frequent-issues",
+      "displayName": "Frequent issue detection",
+      "latestSchemaVersion": "1.0.2"
+    },
+    {
+      "schemaId": "builtin:synthetic.http.scheduling",
+      "displayName": "Frequency and locations",
+      "latestSchemaVersion": "1.4.2"
+    },
+    {
+      "schemaId": "builtin:logmonitoring.log-dpp-rules",
+      "displayName": "Processing",
+      "latestSchemaVersion": "1.0.15"
+    },
+    {
+      "schemaId": "builtin:settings.subscriptions.service",
+      "displayName": "Key requests",
+      "latestSchemaVersion": "0.1.7"
+    },
+    {
+      "schemaId": "builtin:sessionreplay.web.resource-capturing",
+      "displayName": "Resource capture for Session Replay",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:rum.web.custom-rum-javascript-version",
+      "displayName": "Custom RUM JavaScript version",
+      "latestSchemaVersion": "1.0.2"
+    },
+    {
+      "schemaId": "builtin:anomaly-detection.infrastructure-disks",
+      "displayName": "Anomaly detection for infrastructure: Disk",
+      "latestSchemaVersion": "3"
+    },
+    {
+      "schemaId": "builtin:anomaly-detection.kubernetes.cluster",
+      "displayName": "Kubernetes cluster anomaly detection",
+      "latestSchemaVersion": "1.3"
+    },
+    {
+      "schemaId": "builtin:synthetic.http.performance-thresholds",
+      "displayName": "Performance thresholds",
+      "latestSchemaVersion": "1.6"
+    },
+    {
+      "schemaId": "builtin:span-event-attribute",
+      "displayName": "Span events",
+      "latestSchemaVersion": "1.0.17"
+    },
+    {
+      "schemaId": "builtin:ibmmq.queue-managers",
+      "displayName": "IBM MQ queue managers",
+      "latestSchemaVersion": "1"
+    },
+    {
+      "schemaId": "builtin:synthetic.browser.kpms",
+      "displayName": "Key performance metrics",
+      "latestSchemaVersion": "0.0.1"
+    },
+    {
+      "schemaId": "builtin:failure-detection.service.http-parameters",
+      "displayName": "HTTP failure detection parameters",
+      "latestSchemaVersion": "1.0.2"
+    },
+    {
+      "schemaId": "builtin:failure-detection.environment.rules",
+      "displayName": "Failure detection rules",
+      "latestSchemaVersion": "1.0.5"
+    },
+    {
+      "schemaId": "builtin:ibmmq.ims-bridges",
+      "displayName": "IBM MQ IMS bridges",
+      "latestSchemaVersion": "0.0.8"
+    },
+    {
+      "schemaId": "builtin:failure-detection.service.general-parameters",
+      "displayName": "General failure detection parameters",
+      "latestSchemaVersion": "1.0.2"
+    },
+    {
+      "schemaId": "builtin:dt-javascript-runtime.allowed-outbound-connections",
+      "displayName": "Limit outbound connections",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:usability-analytics",
+      "displayName": "Usability analytics",
+      "latestSchemaVersion": "1"
+    },
+    {
+      "schemaId": "builtin:synthetic.browser.scheduling",
+      "displayName": "Frequency and locations",
+      "latestSchemaVersion": "3.4.2"
+    },
+    {
+      "schemaId": "builtin:span-attribute",
+      "displayName": "Span attributes",
+      "latestSchemaVersion": "0.0.31"
+    },
+    {
+      "schemaId": "builtin:ownership.teams",
+      "displayName": "Ownership teams",
+      "latestSchemaVersion": "1.0.5"
+    },
+    {
+      "schemaId": "builtin:mainframe.txmonitoring",
+      "displayName": "Transaction monitoring",
+      "latestSchemaVersion": "1.6.2"
+    },
+    {
+      "schemaId": "builtin:disk.analytics.extension",
+      "displayName": "Disk Analytics Extension",
+      "latestSchemaVersion": "0.0.8"
+    },
+    {
+      "schemaId": "builtin:monitored-technologies.go",
+      "displayName": "Go",
+      "latestSchemaVersion": "0.0.2"
+    },
+    {
+      "schemaId": "builtin:mainframe.mqfilters",
+      "displayName": "IBM MQ filters",
+      "latestSchemaVersion": "1.0.3"
+    },
+    {
+      "schemaId": "builtin:anomaly-detection.rum-custom",
+      "displayName": "Anomaly detection for custom applications",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:monitored-technologies.varnish",
+      "displayName": "Varnish Cache",
+      "latestSchemaVersion": "0.0.2"
+    },
+    {
+      "schemaId": "builtin:nettracer.traffic",
+      "displayName": "NetTracer traffic",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:anomaly-detection.rum-mobile-crash-rate-increase",
+      "displayName": "Crash rate increase settings for mobile applications",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:cloud.cloudfoundry",
+      "displayName": "Cloud Foundry",
+      "latestSchemaVersion": "1.0.4"
+    },
+    {
+      "schemaId": "builtin:anomaly-detection.infrastructure-disks.per-disk-override",
+      "displayName": "Anomaly detection for infrastructure",
+      "latestSchemaVersion": "1"
+    },
+    {
+      "schemaId": "builtin:issue-tracking.integration",
+      "displayName": "Issue-tracking for releases",
+      "latestSchemaVersion": "5.5"
+    },
+    {
+      "schemaId": "builtin:geo-settings",
+      "displayName": "Geolocation settings",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:logmonitoring.timestamp-configuration",
+      "displayName": "Timestamp configuration",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:rum.custom.enablement",
+      "displayName": "Enablement and cost control",
+      "latestSchemaVersion": "1.1.6"
+    },
+    {
+      "schemaId": "builtin:anomaly-detection.infrastructure-hosts",
+      "displayName": "Anomaly detection for infrastructure: Host",
+      "latestSchemaVersion": "1.2.8"
+    },
+    {
+      "schemaId": "builtin:rum.web.beacon-domain-origins",
+      "displayName": "Beacon origins for CORS",
+      "latestSchemaVersion": "1.0.3"
+    },
+    {
+      "schemaId": "builtin:custom-unit",
+      "displayName": "Custom units",
+      "latestSchemaVersion": "0.3"
+    },
+    {
+      "schemaId": "builtin:host.monitoring.aix-kernel-extension",
+      "displayName": "AIX kernel extension",
+      "latestSchemaVersion": "1"
+    },
+    {
+      "schemaId": "builtin:anomaly-detection.infrastructure-vmware",
+      "displayName": "Anomaly detection for VMware",
+      "latestSchemaVersion": "1"
+    },
+    {
+      "schemaId": "builtin:rum.resource-timing-origins",
+      "displayName": "Advanced correlation",
+      "latestSchemaVersion": "0.0.4"
+    },
+    {
+      "schemaId": "builtin:declarativegrouping",
+      "displayName": "Declarative process grouping",
+      "latestSchemaVersion": "1.0.20"
+    },
+    {
+      "schemaId": "builtin:span-context-propagation",
+      "displayName": "Span context propagation",
+      "latestSchemaVersion": "0.1.18"
+    },
+    {
+      "schemaId": "builtin:bizevents.http.incoming",
+      "displayName": "Capture business events with OneAgent",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:rum.ip-determination",
+      "displayName": "IP determination",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:opentelemetry-metrics",
+      "displayName": "OpenTelemetry metrics",
+      "latestSchemaVersion": "1.2"
+    },
+    {
+      "schemaId": "builtin:audit-log",
+      "displayName": "Log audit events",
+      "latestSchemaVersion": "1"
+    },
+    {
+      "schemaId": "builtin:process-group.cloud-application-workload-detection",
+      "displayName": "Cloud application and workload detection",
+      "latestSchemaVersion": "1.4"
+    },
+    {
+      "schemaId": "builtin:monitored-technologies.wsmb",
+      "displayName": "IBM Integration Bus | IBM App Connect Enterprise",
+      "latestSchemaVersion": "0.0.1"
+    },
+    {
+      "schemaId": "builtin:eec.remote",
+      "displayName": "Extension Execution Controller",
+      "latestSchemaVersion": "0.1.1"
+    },
+    {
+      "schemaId": "builtin:synthetic.browser.assigned-applications",
+      "displayName": "Assign synthetic monitor to web applications",
+      "latestSchemaVersion": "1.1.1"
+    },
+    {
+      "schemaId": "builtin:sessionreplay.web.privacy-preferences",
+      "displayName": "Session replay data privacy",
+      "latestSchemaVersion": "1.0.4"
+    },
+    {
+      "schemaId": "builtin:anomaly-detection.disk-rules",
+      "displayName": "Disk anomaly detection rules",
+      "latestSchemaVersion": "1.0.2"
+    },
+    {
+      "schemaId": "builtin:availability.process-group-alerting",
+      "displayName": "Process group availability monitoring",
+      "latestSchemaVersion": "1"
+    },
+    {
+      "schemaId": "builtin:logmonitoring.log-agent-configuration",
+      "displayName": "OneAgent",
+      "latestSchemaVersion": "1.1.12"
+    },
+    {
+      "schemaId": "builtin:synthetic.http.cookies",
+      "displayName": "Cookies",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:anomaly-detection.rum-web",
+      "displayName": "Anomaly detection for applications",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:elasticsearch.user-session-export-settings-v2",
+      "displayName": "User session exports",
+      "latestSchemaVersion": "0.0.15"
+    },
+    {
+      "schemaId": "builtin:user-appfw-preferences",
+      "displayName": "App Framework user Preferences",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:accounting.ddu.limit",
+      "displayName": "Davis data units pools",
+      "latestSchemaVersion": "3.4.1"
+    },
+    {
+      "schemaId": "builtin:rum.web.resource-types",
+      "displayName": "Resource types",
+      "latestSchemaVersion": "1.0.2"
+    },
+    {
+      "schemaId": "builtin:monitored-technologies.apache",
+      "displayName": "Apache HTTP Server",
+      "latestSchemaVersion": "0.0.1"
+    },
+    {
+      "schemaId": "builtin:cloud.kubernetes",
+      "displayName": "Monitoring settings",
+      "latestSchemaVersion": "2.5"
+    },
+    {
+      "schemaId": "builtin:monitoring.slo.normalization",
+      "displayName": "Service-level objective setup",
+      "latestSchemaVersion": "0.6"
+    },
+    {
+      "schemaId": "builtin:rum.web.browser-exclusion",
+      "displayName": "Exclude/Include browsers from monitoring",
+      "latestSchemaVersion": "1"
+    },
+    {
+      "schemaId": "builtin:alerting.profile",
+      "displayName": "Problem alerting profiles",
+      "latestSchemaVersion": "8.2"
+    },
+    {
+      "schemaId": "builtin:logmonitoring.log-storage-settings",
+      "displayName": "Log storage configuration",
+      "latestSchemaVersion": "1"
+    },
+    {
+      "schemaId": "builtin:anomaly-detection.infrastructure-aws",
+      "displayName": "Anomaly detection for AWS",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:process.custom-process-monitoring-rule",
+      "displayName": "Custom process monitoring rules",
+      "latestSchemaVersion": "0.4.4"
+    },
+    {
+      "schemaId": "builtin:synthetic.http.outage-handling",
+      "displayName": "Outage handling",
+      "latestSchemaVersion": "1.3.2"
+    },
+    {
+      "schemaId": "builtin:remote.environment",
+      "displayName": "Remote environments",
+      "latestSchemaVersion": "1.0.6"
+    },
+    {
+      "schemaId": "builtin:logmonitoring.log-drop-rules",
+      "displayName": "Log drop rules",
+      "latestSchemaVersion": "1.0.1"
+    },
+    {
+      "schemaId": "builtin:cloud-automation.instances",
+      "displayName": "Cloud Automation instances",
+      "latestSchemaVersion": "1.0.4"
+    },
+    {
+      "schemaId": "builtin:logmonitoring.logs-on-grail-activate",
+      "displayName": "Activate Grail for logs and events",
+      "latestSchemaVersion": "0.0.3"
+    },
+    {
+      "schemaId": "builtin:synthetic.browser.performance-thresholds",
+      "displayName": "Performance thresholds",
+      "latestSchemaVersion": "1.6"
+    },
+    {
+      "schemaId": "builtin:disk.options",
+      "displayName": "Disk options",
+      "latestSchemaVersion": "1.2.6"
+    },
+    {
+      "schemaId": "builtin:settings.mutedrequests",
+      "displayName": "Muted requests",
+      "latestSchemaVersion": "0.0.4"
+    },
+    {
+      "schemaId": "builtin:rum.web.app-detection",
+      "displayName": "Application detection",
+      "latestSchemaVersion": "2.0.1"
+    }
+  ],
+  "totalCount": 183
+}

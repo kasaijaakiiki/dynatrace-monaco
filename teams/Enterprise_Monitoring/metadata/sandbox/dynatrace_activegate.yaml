@@ -1,0 +1,17 @@
+---
+# Comment
+DynatraceEnvironment: sandbox
+Defaults:
+  SupportGroup: Enterprise_Monitoring
+  ApplicationName: Dynatrace
+  FunctionalArea: Sandbox
+  FunctionalRole: ActiveGate
+  LogicalEnvironment: SBX
+Hosts:
+  lmndgcause2x10.np.kugonza.com: ""
+  lmndgcausw2x10.np.kugonza.com: ""
+  lmndgcause2x00.np.kugonza.com: ""
+  lmndgcausw2x00.np.kugonza.com: ""
+  lmndgc01094x00.np.kugonza.com: ""
+  lmndgs01094x00.np.kugonza.com: ""
+  lmndgs01094x01.np.kugonza.com: ""

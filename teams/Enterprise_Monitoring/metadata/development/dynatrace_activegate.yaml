@@ -1,0 +1,23 @@
+---
+DynatraceEnvironment: development
+Defaults:
+  SupportGroup: Enterprise_Monitoring
+  ApplicationName: Dynatrace
+  FunctionalArea: Dev
+  FunctionalRole: ActiveGate
+  LogicalEnvironment: ADT
+Hosts:
+  lmndgcause2d10.np.kugonza.com: ""
+  lmndgcause2d11.np.kugonza.com: ""
+  lmndgcausw2d10.np.kugonza.com: ""
+  lmndgcausw2d11.np.kugonza.com: ""
+  lmndgcause2d00.np.kugonza.com: ""
+  lmndgcause2d01.np.kugonza.com: ""
+  lmndgcausw2d00.np.kugonza.com: ""
+  lmndgcausw2d01.np.kugonza.com: ""
+  lmndgc01094d00.np.kugonza.com: ""
+  lmndgc01094d01.np.kugonza.com: ""
+  lmndgs01094d00.np.kugonza.com: ""
+  lmndgs01094d01.np.kugonza.com: ""
+  lmndgs01094d02.np.kugonza.com: ""
+  lmndgs01094d03.np.kugonza.com: ""

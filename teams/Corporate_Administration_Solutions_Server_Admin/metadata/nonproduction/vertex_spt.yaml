@@ -1,0 +1,28 @@
+---
+DynatraceEnvironment: nonproduction
+Defaults:
+  SupportGroup: Corporate_Administration_Solutions_Server_Admin
+  ApplicationName: Vertex
+  FunctionalArea: 9
+  LogicalEnvironment: SPT
+Hosts:
+  wapvtx01094d06.np.kugonza.com:
+    FunctionalRole: "App"
+  wapvtx01094d07.np.kugonza.com:
+    FunctionalRole: "App"
+  wwbvtx01094d05.np.kugonza.com:
+    FunctionalRole: "Web"
+  wwbvtx01094d06.np.kugonza.com:
+    FunctionalRole: "Web"
+  wwbvtx01094d07.np.kugonza.com:
+    FunctionalRole: "Web"
+  wwbvtx01094d08.np.kugonza.com:
+    FunctionalRole: "Web"
+  wwbvtx01094d09.np.kugonza.com:
+    FunctionalRole: "Web"
+  wwbvtx01094d10.np.kugonza.com:
+    FunctionalRole: "Web"
+  WAPARI01094S01.np.kugonza.com:
+    FunctionalRole: "Web_Ariba_Connector"
+  WAPARI01094S02.np.kugonza.com:
+    FunctionalRole: "Web_Ariba_Connector"

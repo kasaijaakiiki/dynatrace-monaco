@@ -1,0 +1,28 @@
+---
+DynatraceEnvironment: nonproduction
+Defaults:
+  SupportGroup: ECM_Content_Platforms
+  ApplicationName: Enterprise_Content_Management
+  FunctionalArea: ADT
+  LogicalEnvironment: ADT
+Hosts:
+  lapecm01094d11-d2.adt.np.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094d12-d2.adt.np.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094d21-d1.adt.np.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094d21-d2.adt.np.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094d22-d1.adt.np.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094d22-d2.adt.np.kugonza.com:
+    FunctionalRole: WAS
+  ldmecm01094d02-d1.adt.np.kugonza.com:
+    FunctionalRole: DMGR
+  ldmecm01094d02-d2.adt.np.kugonza.com:
+    FunctionalRole: DMGR
+  lwbecm01094d04-d2.adt.np.kugonza.com:
+    FunctionalRole: IHS
+  sapecm01094d10.adt.np.kugonza.com:
+    FunctionalRole: SAP_Content_Collector

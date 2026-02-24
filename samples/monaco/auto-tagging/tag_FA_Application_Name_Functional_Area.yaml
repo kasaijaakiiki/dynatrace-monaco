@@ -1,0 +1,60 @@
+# Replace {{ Application_Name }}
+# Replace {{ Functional_Area }} with functional area metadata value
+configs:
+  - id: autoTag_FA_{{ Application_Name }}_{{ Functional_Area }}
+    type:
+      settings:
+        schema: builtin:tags.auto-tagging
+        scope: environment
+    config:
+      name: FA_{{ Application_Name }}_{{ Functional_Area }}
+      template: "../templates/builtin_tags.auto-tagging.go.tmpl"
+      skip: false
+      parameters:
+        description: "FA_{{ Application_Name }}_{{ Functional_Area }}"
+        rules:
+          type: value
+          value:
+            - valueNormalization: "Leave text as-is"
+              type: "ME"
+              entityType: "HOST"
+              hostToPGPropagation: false
+              enabled: true
+              conditions:
+                - key: "HOST_CUSTOM_METADATA"
+                  dynamicKeySource: "ENVIRONMENT"
+                  dynamicKey: "ApplicationName"
+                  operator: "EQUALS"
+                  stringValue: "{{ Application_Name }}"
+                  caseSensitive: true
+                - key: "HOST_CUSTOM_METADATA"
+                  dynamicKeySource: "ENVIRONMENT"
+                  dynamicKey: "FunctionalArea"
+                  operator: "EQUALS"
+                  stringValue: "{{ Functional_Area }}"
+                  caseSensitive: true
+
+            - valueNormalization: "Leave text as-is"
+              type: "ME"
+              entityType: "PROCESS_GROUP"
+              pgToHostPropagation: false
+              pgToServicePropagation: true
+              enabled: true
+              conditions:
+                - key: "HOST_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "FA_{{ Application_Name }}_{{ Functional_Area }}"
+
+    environmentOverrides:
+      - environment: sandbox
+        override:
+          skip: false
+      - environment: development
+        override:
+          skip: false
+      - environment: nonproduction
+        override:
+          skip: false
+      - environment: production
+        override:
+          skip: false

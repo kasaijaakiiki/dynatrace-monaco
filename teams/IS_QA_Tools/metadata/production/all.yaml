@@ -1,0 +1,12 @@
+---
+DynatraceEnvironment: production
+Defaults:
+  SupportGroup: IS_QA_Tools
+  ApplicationName: OpenText_ALM
+  FunctionalArea: Prod
+  FunctionalRole: Web
+  LogicalEnvironment: PRD
+Hosts:
+  WAPALA01094P20.corp.kugonza.com: ""
+  WAPALA01094P21.corp.kugonza.com: ""
+  WAPALA01094P22.corp.kugonza.com: ""

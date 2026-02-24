@@ -1,0 +1,76 @@
+# Comment
+configs:
+  - id: mz_LE_Vertex_9_QAT
+    type:
+      settings:
+        schema: builtin:management-zones
+        scope: environment
+    config:
+      name: "Vertex: 9: QAT"
+      template: "../templates/builtin_management-zones.go.tmpl"
+      skip: false
+      parameters:
+        description: "Vertex Application"
+        rules:
+          type: value
+          value:
+            - enabled: true
+              type: ME
+              entityType: "BROWSER_MONITOR"
+              conditions:
+                - key: "BROWSER_MONITOR_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "FA_Vertex_9"
+                - key: "BROWSER_MONITOR_TAGS"
+                  operator: "EQUALS"
+                  tag: "LogicalEnvironment:QAT"
+
+            - enabled: true
+              type: ME
+              entityType: "HTTP_MONITOR"
+              conditions:
+                - key: "HTTP_MONITOR_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "FA_Vertex_9"
+                - key: "HTTP_MONITOR_TAGS"
+                  operator: "EQUALS"
+                  tag: "LogicalEnvironment:QAT"
+
+            - enabled: true
+              type: ME
+              entityType: "PROCESS_GROUP"
+              conditions:
+                - key: "HOST_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "FA_Vertex_9"
+                - key: "HOST_TAGS"
+                  operator: "EQUALS"
+                  tag: "LogicalEnvironment:QAT"
+              pgToHostPropagation: true
+              pgToServicePropagation: true
+
+            - enabled: true
+              type: ME
+              entityType: "HOST"
+              conditions:
+                - key: "HOST_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "FA_Vertex_9"
+                - key: "HOST_TAGS"
+                  operator: "EQUALS"
+                  tag: "LogicalEnvironment:QAT"
+              hostToPGPropagation: true
+
+    environmentOverrides:
+      - environment: sandbox
+        override:
+          skip: false
+      - environment: development
+        override:
+          skip: false
+      - environment: nonproduction
+        override:
+          skip: false
+      - environment: production
+        override:
+          skip: true

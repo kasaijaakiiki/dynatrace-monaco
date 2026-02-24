@@ -1,0 +1,32 @@
+configs:
+  - id: af60552c-c4f2-47f4-858f-6d28f01455f6
+    config:
+      name: Vertex 9
+      parameters:
+        builtinmanagementzones_mz_LE_Vertex_9_PRD:
+          configId: mz_LE_Vertex_9_PRD
+          configType: builtin:management-zones
+          project: Corporate_Administration_Solutions_Server_Admin.management-zones
+          property: id
+          type: reference
+        extractedIDs:
+          type: value
+          value:
+            id_SERVICE_608381B0F1F5EAE2: SERVICE-608381B0F1F5EAE2
+      template: prod_Vertex_9_af60552c-c4f2-47f4-858f-6d28f01455f6.json
+      skip: false
+    type:
+      api: dashboard
+    environmentOverrides:
+      - environment: sandbox
+        override:
+          skip: false
+      - environment: development
+        override:
+          skip: true
+      - environment: nonproduction
+        override:
+          skip: true
+      - environment: production
+        override:
+          skip: false

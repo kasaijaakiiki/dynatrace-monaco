@@ -1,0 +1,24 @@
+---
+DynatraceEnvironment: nonproduction
+Defaults:
+  SupportGroup: Server_Hardware_Engineering
+  ApplicationName: IBM_VIOS
+  LogicalEnvironment: PRD
+  FunctionalArea: Prod
+Hosts::
+  vio10aixp8aw:
+    FunctionalRole: Server-9080-HEX-SN7885258
+  vio10aixp8bw:
+    FunctionalRole: Server-9080-HEX-SN7885258
+  vio10aixp10aq:
+    FunctionalRole: Server-9080-HEX-SN78851F8
+  vio10aixp10bq:
+    FunctionalRole: Server-9080-HEX-SN78851F8
+  vio10aixp7aw:
+    FunctionalRole: Server-9080-HEX-SN78851E8
+  vio10aixp7bw:
+    FunctionalRole: Server-9080-HEX-SN78851E8
+  vio10aixp9aq:
+    FunctionalRole: Server-9080-HEX-SN78851D8
+  vio10aixp9bq:
+    FunctionalRole: Server-9080-HEX-SN78851D8

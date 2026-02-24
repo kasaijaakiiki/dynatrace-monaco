@@ -1,0 +1,12 @@
+---
+DynatraceEnvironment: nonproduction
+Defaults:
+  SupportGroup: Solution_Support_Warehouse
+  ApplicationName: ShipExec
+  FunctionalArea: Dev
+  LogicalEnvironment: ADT
+Hosts:
+  lapspx01094x01.sbx.np.kugonza.com:
+    FunctionalRole: Middleware
+  WAPUPS01094T91.corp.kugonza.com:
+    FunctionalRole: Application

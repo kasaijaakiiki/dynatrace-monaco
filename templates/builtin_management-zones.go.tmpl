@@ -1,0 +1,105 @@
+{{- /* builtin:management-zones 1.0.6 */ -}}
+{
+    "name": "{{.name}}",
+    "description": "{{.description}}",
+    "rules": [
+        {{- range $i, $e := .rules}}
+            {{- if $i}},{{- end}}
+        {
+            "enabled": {{$e.enabled}},
+            {{/* Types: ME, DIMENSION, SELECTOR */ -}}
+            "type": "{{$e.type}}",
+            {{ if eq .type "ME" -}}
+
+            "attributeRule": {
+                "entityType": "{{$e.entityType}}",
+
+                {{- if eq $e.entityType "AZURE" }}
+                "azureToServicePropagation": {{$e.azureToServicePropagation}},
+                "azureToPGPropagation": {{$e.azureToPGPropagation}},
+                {{- end}}            
+
+                {{- if eq $e.entityType "PROCESS_GROUP" }}
+                "pgToHostPropagation": {{$e.pgToHostPropagation}},
+                "pgToServicePropagation": {{$e.pgToServicePropagation}},
+                {{- end}}            
+
+                {{- if eq $e.entityType "HOST" }}
+                "hostToPGPropagation": {{$e.hostToPGPropagation}},
+                {{- end}}            
+
+                {{- if eq $e.entityType "CUSTOM_DEVICE_GROUP" }}
+                "customDeviceGroupToCustomDevicePropagation": {{$e.customDeviceGroupToCustomDevicePropagation}},
+                {{- end}}
+
+                {{- if eq $e.entityType "SERVICE" }}
+                "serviceToHostPropagation": {{$e.serviceToHostPropagation}},
+                "serviceToPGPropagation": {{$e.serviceToPGPropagation}},
+                {{- end}}         
+
+                "conditions": [
+                    {{- range $j, $elem := $e.conditions}}
+                    {{- if $j}},{{- end}}
+                    {
+                        "key": "{{$elem.key}}",
+
+                        {{- if or 
+                            (eq $elem.key "HOST_CUSTOM_METADATA")
+                            (eq $elem.key "PROCESS_GROUP_CUSTOM_METADATA")
+                        }}
+                        "dynamicKeySource": "{{$elem.dynamicKeySource}}",
+                        {{- end}}
+
+                        {{- if or 
+                            (eq $elem.key "CLOUD_APPLICATION_LABELS")
+                            (eq $elem.key "CLOUD_APPLICATION_NAMESPACE_LABELS")
+                            (eq $elem.key "HOST_KUBERNETES_LABELS")
+                            (eq $elem.key "PROCESS_GROUP_PREDEFINED_METADATA")
+                            (eq $elem.key "CUSTOM_DEVICE_METADATA")
+                            (eq $elem.key "ENTERPRISE_APPLICATION_METADATA")
+                            (eq $elem.key "DATA_CENTER_SERVICE_METADATA")
+                            (eq $elem.key "HOST_CUSTOM_METADATA")
+                            (eq $elem.key "PROCESS_GROUP_CUSTOM_METADATA")
+                        }}
+                        "dynamicKey": "{{$elem.dynamicKey}}",
+                        {{- end}}
+                        "operator": "{{$elem.operator}}",
+                        {{- if index $elem "tag"}}
+                        "tag": "{{$elem.tag}}"
+                        {{- end}}
+
+                        {{- if index $elem "enumValue"}}
+                        "enumValue": "{{$elem.enumValue}}",
+                        {{- end}}
+
+                        {{- if index $elem "stringValue"}}
+                        "stringValue": "{{$elem.stringValue}}",
+                        {{- end}}
+
+                        {{- if index $elem "integerValue"}}
+                        "integerValue": "{{$elem.integerValue}}",
+                        {{- end}}
+                        
+                        {{- if index $elem "entityId"}}
+                        "entityId": "{{$elem.entityId}}",
+                        {{- end}}
+
+                        {{- if index $elem "caseSensitive"}}
+                        "caseSensitive": {{$elem.caseSensitive}} 
+                        {{- end}}
+                     }{{end}}
+                ]
+            }
+
+            {{- end}}
+
+            {{- if eq .type "DIMENSION" -}}
+            {{- end}}         
+
+            {{- if eq .type "SELECTOR" -}}
+            "entitySelector": "{{$e.entitySelector}}"
+            {{- end}}
+        }
+        {{- end}}
+    ]
+}

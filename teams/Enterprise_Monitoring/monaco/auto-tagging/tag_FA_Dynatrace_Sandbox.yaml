@@ -1,0 +1,58 @@
+configs:
+  - id: autoTag_FA_Dynatrace_Sandbox
+    type:
+      settings:
+        schema: builtin:tags.auto-tagging
+        scope: environment
+    config:
+      name: FA_Dynatrace_Sandbox
+      template: "../templates/builtin_tags.auto-tagging.go.tmpl"
+      skip: false
+      parameters:
+        description: "FA_Dynatrace_Sandbox"
+        rules:
+          type: value
+          value:
+            - valueNormalization: "Leave text as-is"
+              type: "ME"
+              entityType: "HOST"
+              hostToPGPropagation: false
+              enabled: true
+              conditions:
+                - key: "HOST_CUSTOM_METADATA"
+                  dynamicKeySource: "ENVIRONMENT"
+                  dynamicKey: "ApplicationName"
+                  operator: "EQUALS"
+                  stringValue: "Dynatrace"
+                  caseSensitive: true
+                - key: "HOST_CUSTOM_METADATA"
+                  dynamicKeySource: "ENVIRONMENT"
+                  dynamicKey: "FunctionalArea"
+                  operator: "EQUALS"
+                  stringValue: "Sandbox"
+                  caseSensitive: true
+
+            - valueNormalization: "Leave text as-is"
+              type: "ME"
+              entityType: "PROCESS_GROUP"
+              pgToHostPropagation: false
+              pgToServicePropagation: true
+              enabled: true
+              conditions:
+                - key: "HOST_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "FA_Dynatrace_Sandbox"
+
+    environmentOverrides:
+      - environment: sandbox
+        override:
+          skip: false
+      - environment: development
+        override:
+          skip: true
+      - environment: nonProduction
+        override:
+          skip: true
+      - environment: Production
+        override:
+          skip: true

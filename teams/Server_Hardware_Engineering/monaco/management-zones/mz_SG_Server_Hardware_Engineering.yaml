@@ -1,0 +1,63 @@
+configs:
+  - id: mz_SG_Server_Hardware_Engineering
+    type:
+      settings:
+        schema: builtin:management-zones
+        scope: environment
+    config:
+      name: "Server_Hardware_Engineering"
+      template: "../templates/builtin_management-zones.go.tmpl"
+      skip: false
+      parameters:
+        description: "Server_Hardware_Engineering Support Group"
+        rules:
+          type: value
+          value:
+            - enabled: true
+              type: ME
+              entityType: "BROWSER_MONITOR"
+              conditions:
+                - key: "BROWSER_MONITOR_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "SG_Server_Hardware_Engineering"
+
+            - enabled: true
+              type: ME
+              entityType: "HTTP_MONITOR"
+              conditions:
+                - key: "HTTP_MONITOR_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "SG_Server_Hardware_Engineering"
+
+            - enabled: true
+              type: ME
+              entityType: "PROCESS_GROUP"
+              conditions:
+                - key: "HOST_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "SG_Server_Hardware_Engineering"
+              pgToHostPropagation: true
+              pgToServicePropagation: true
+
+            - enabled: true
+              type: ME
+              entityType: "HOST"
+              conditions:
+                - key: "HOST_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "SG_Server_Hardware_Engineering"
+              hostToPGPropagation: true
+
+    environmentOverrides:
+      - environment: sandbox
+        override:
+          skip: false
+      - environment: development
+        override:
+          skip: false
+      - environment: nonproduction
+        override:
+          skip: false
+      - environment: production
+        override:
+          skip: false

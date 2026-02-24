@@ -1,0 +1,52 @@
+configs:
+  - id: autoTag_APP_Enterprise_Content_Management
+    type:
+      settings:
+        schema: builtin:tags.auto-tagging
+        scope: environment
+    config:
+      name: APP_Enterprise_Content_Management
+      template: "../templates/builtin_tags.auto-tagging.go.tmpl"
+      skip: false
+      parameters:
+        description: "Enterprise_Content_Management"
+        rules:
+          type: value
+          value:
+            - valueNormalization: "Leave text as-is"
+              type: "ME"
+              entityType: "HOST"
+              hostToPGPropagation: false
+              enabled: true
+              conditions:
+                - key: "HOST_CUSTOM_METADATA"
+                  dynamicKeySource: "ENVIRONMENT"
+                  dynamicKey: "ApplicationName"
+                  operator: "EQUALS"
+                  stringValue: "Enterprise_Content_Management"
+                  caseSensitive: true
+
+            - valueNormalization: "Leave text as-is"
+              type: "ME"
+              entityType: "PROCESS_GROUP"
+              pgToHostPropagation: false
+              pgToServicePropagation: true
+              enabled: true
+              conditions:
+                - key: "HOST_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "APP_Enterprise_Content_Management"
+
+    environmentOverrides:
+      - environment: sandbox
+        override:
+          skip: false
+      - environment: development
+        override:
+          skip: false
+      - environment: nonproduction
+        override:
+          skip: false
+      - environment: production
+        override:
+          skip: false

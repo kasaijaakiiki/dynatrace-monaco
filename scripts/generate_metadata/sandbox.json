@@ -1,0 +1,58 @@
+{
+  "lmndgcause2x10.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Sandbox",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "SBX"
+  },
+  "lmndgcausw2x10.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Sandbox",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "SBX"
+  },
+  "lmndgcause2x00.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Sandbox",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "SBX"
+  },
+  "lmndgcausw2x00.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Sandbox",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "SBX"
+  },
+  "lmndgc01094x00.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Sandbox",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "SBX"
+  },
+  "lmndgs01094x00.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Sandbox",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "SBX"
+  },
+  "lmndgs01094x01.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Sandbox",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "SBX"
+  },
+  "lmntkmausw2x00.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "EM_Personal_Test_Servers",
+    "FunctionalArea": "Sandbox",
+    "FunctionalRole": "Cool_Test_Server",
+    "LogicalEnvironment": "SBX"
+  }
+}

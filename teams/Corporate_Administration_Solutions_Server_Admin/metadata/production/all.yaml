@@ -1,0 +1,19 @@
+---
+DynatraceEnvironment: production
+Defaults:
+  SupportGroup: Corporate_Administration_Solutions_Server_Admin
+  ApplicationName: Default
+  FunctionalArea: Default
+  FunctionalRole: Default
+  LogicalEnvironment: PRD
+Hosts:
+  WWBVTX01094P01.corp.kugonza.com: ""
+  WWBVTX01094P02.corp.kugonza.com: ""
+  WWBVTX01094P06.corp.kugonza.com: ""
+  WWBVTX01094P03.corp.kugonza.com: ""
+  WWBVTX01094P05.corp.kugonza.com: ""
+  WWBVTX01094P04.corp.kugonza.com: ""
+  WAPARI01094P01.corp.kugonza.com: ""
+  WAPARI01094P02.corp.kugonza.com: ""
+  WAPVTX01094P01.corp.kugonza.com: ""
+  WAPVTX01094P02.corp.kugonza.com: ""

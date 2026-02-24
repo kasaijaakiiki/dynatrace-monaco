@@ -1,0 +1,12 @@
+---
+# Comment to force pipeline run #2
+DynatraceEnvironment: development
+Defaults:
+  SupportGroup: Enterprise_Monitoring
+  ApplicationName: Dynatrace
+  FunctionalArea: Dev
+  FunctionalRole: ActiveGate_Proxy
+  LogicalEnvironment: ADT
+Hosts:
+  lmndap01094d00.np.kugonza.com: ""
+  lmndap01094d01.np.kugonza.com: ""

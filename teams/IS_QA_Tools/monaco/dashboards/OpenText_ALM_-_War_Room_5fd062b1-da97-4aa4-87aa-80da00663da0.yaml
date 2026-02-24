@@ -1,0 +1,21 @@
+configs:
+  - id: 5fd062b1-da97-4aa4-87aa-80da00663da0
+    config:
+      name: OpenText ALM - War Room
+      template: OpenText_ALM_-_War_Room_5fd062b1-da97-4aa4-87aa-80da00663da0.json
+      skip: false
+    type:
+      api: dashboard
+    environmentOverrides:
+      - environment: sandbox
+        override:
+          skip: false
+      - environment: development
+        override:
+          skip: false
+      - environment: nonproduction
+        override:
+          skip: false
+      - environment: production
+        override:
+          skip: false

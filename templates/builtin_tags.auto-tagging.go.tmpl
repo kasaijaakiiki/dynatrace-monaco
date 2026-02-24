@@ -1,0 +1,67 @@
+{{- /* builtin:tags.auto-tagging */ -}}
+{
+    "name": "{{.name}}",
+    "description": "{{.description}}",
+    "rules": [
+        {{- range $i, $e := .rules}}
+            {{- if $i}},{{- end}}
+        {
+            "enabled": {{$e.enabled}},
+            {{- if index $e "valueFormat"}}
+            "valueFormat": "{{$e.valueFormat}}",
+            {{- end}}
+            "valueNormalization": "{{$e.valueNormalization}}",
+            "type": "{{$e.type}}"
+            {{- if eq .type "ME" -}},
+            "attributeRule": {
+                "entityType": "{{$e.entityType}}",
+                "conditions": [
+                    {{- range $j, $elem := $e.conditions}}
+                    {{- if $j}},{{- end}}
+                    {
+                        "key": "{{$elem.key}}",
+                        {{- if eq $elem.key "HOST_CUSTOM_METADATA"}}
+                        "dynamicKeySource": "{{$elem.dynamicKeySource}}",
+                        "dynamicKey": "{{$elem.dynamicKey}}",
+                        {{- end}}
+                        "operator": "{{$elem.operator}}"
+                        {{- if and (ne $elem.operator "EXISTS") (ne $elem.operator "NOT_EXISTS") -}},
+                        {{- if eq $elem.key "HOST_TAGS"}}
+                        "tag": "{{$elem.tag}}"
+                        {{- else if index $elem "enumValue"}}
+                        "enumValue": "{{$elem.enumValue}}"
+                        {{- else}}
+                        "stringValue": "{{$elem.stringValue}}",
+                        "caseSensitive": {{$elem.caseSensitive}}                        {{end}}
+                        {{- end}}
+                    }
+                    {{end}}
+                ]
+
+                {{- if eq $e.entityType "PROCESS_GROUP"}},
+                "pgToHostPropagation": {{$e.pgToHostPropagation}},
+                "pgToServicePropagation": {{$e.pgToServicePropagation}}
+                {{- end}}
+
+                {{- if eq $e.entityType "SERVICE"}},
+                "serviceToHostPropagation": {{$e.serviceToHostPropagation}},
+                "serviceToPGPropagation": {{$e.serviceToPGPropagation}}
+                {{- end}}
+
+                {{- if eq $e.entityType "HOST" -}},
+                "hostToPGPropagation": {{$e.hostToPGPropagation}}
+                {{- end}}
+
+                {{- if eq $e.entityType "AZURE"}},
+                "azureToServicePropagation": {{$e.azureToServicePropagation}},
+                "azureToPGPropagation": {{$e.azureToPGPropagation}}
+                {{- end}}
+            }
+
+            {{- else}},
+            "entitySelector": "{{$e.entitySelector}}"
+            {{- end}}
+        }
+        {{- end}}
+    ]
+}

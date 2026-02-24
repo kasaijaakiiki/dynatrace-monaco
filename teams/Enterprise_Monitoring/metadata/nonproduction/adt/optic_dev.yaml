@@ -1,0 +1,32 @@
+---
+DynatraceEnvironment: nonproduction
+Defaults:
+  SupportGroup: Enterprise_Monitoring
+  ApplicationName: OPTIC
+  FunctionalArea: NP
+  LogicalEnvironment: ADT
+Hosts:
+  lmncamause2d00.np.kugonza.com:
+    FunctionalRole: Control
+  lmncamause2d01.np.kugonza.com:
+    FunctionalRole: Control
+  lmncamause2d02.np.kugonza.com:
+    FunctionalRole: Control
+  lmncawause2d00.np.kugonza.com:
+    FunctionalRole: Worker
+  lmncawause2d01.np.kugonza.com:
+    FunctionalRole: Worker
+  lmncawause2d02.np.kugonza.com:
+    FunctionalRole: Worker
+  lmncawause2d03.np.kugonza.com:
+    FunctionalRole: Worker
+  lmncanause2d00.np.kugonza.com:
+    FunctionalRole: NFS
+  lmncanause2d01.np.kugonza.com:
+    FunctionalRole: NFS
+  lmnopsausw2d00.np.kugonza.com:
+    FunctionalRole: Pulsar2Splunk
+  lmnopsausw2d01.np.kugonza.com:
+    FunctionalRole: Pulsar2Splunk
+  lmnopsausw2d02.np.kugonza.com:
+    FunctionalRole: Pulsar2Splunk

@@ -1,0 +1,24 @@
+---
+DynatraceEnvironment: nonproduction
+Defaults:
+  SupportGroup: Server_Hardware_Engineering
+  ApplicationName: IBM_VIOS
+  LogicalEnvironment: PRD
+  FunctionalArea: ECOM_BD
+Hosts:
+  vio9edlt01aw:
+    FunctionalRole: Server-9080-M9S-SN7840E08
+  vio9edlt01bw:
+    FunctionalRole: Server-9080-M9S-SN7840E08
+  vio9edut01aw:
+    FunctionalRole: Server-9080-M9S-SN7840E08
+  vio9edut01bw:
+    FunctionalRole: Server-9080-M9S-SN7840E08
+  vio9edlt02aw:
+    FunctionalRole: Server-9080-M9S-SN7840E68
+  vio9edlt02bw:
+    FunctionalRole: Server-9080-M9S-SN7840E68
+  vio9edut02aw:
+    FunctionalRole: Server-9080-M9S-SN7840E68
+  vio9edut02bw:
+    FunctionalRole: Server-9080-M9S-SN7840E68

@@ -1,0 +1,12 @@
+---
+DynatraceEnvironment: development
+Defaults:
+  SupportGroup: Enterprise_Monitoring
+  ApplicationName: OpenText_APM
+  FunctionalArea: Dev
+  LogicalEnvironment: ADT
+Hosts:
+  lmnapg01094d01.np.kugonza.com:
+    FunctionalRole: Gateway
+  lmnapg01094d02.np.kugonza.com:
+    FunctionalRole: Gateway

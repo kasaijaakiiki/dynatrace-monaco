@@ -1,0 +1,10 @@
+---
+DynatraceEnvironment: nonproduction
+Defaults:
+  SupportGroup: Enterprise_Monitoring
+  ApplicationName: Dynatrace
+  FunctionalArea: NonProd
+  FunctionalRole: Automation
+  LogicalEnvironment: QAT
+Hosts:
+  lmndasausw2n00.np.kugonza.com: ""

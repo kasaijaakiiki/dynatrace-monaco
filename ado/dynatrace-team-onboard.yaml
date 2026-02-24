@@ -1,0 +1,46 @@
+####
+# Pipeline      : dynatrace-team-onboard
+# Description   :
+# Author        : Akiiki Kugonza
+# Creation Date : 2/7/2024
+# Last Modified : 2/7/2024
+# History       :
+# 20240207 - Initial version for testing ADO deployments. -KUG
+####
+name: dynatrace-team-onboard
+
+trigger: none
+pr: none
+
+parameters:
+  - name: SupportGroup
+    displayName: Support Group Name (No special chars, blanks replaced with underscores)
+    type: string
+
+pool:
+  name: shared-ubuntu-pd-vmss
+
+stages:
+  - stage: BuildTeamDir
+    displayName: Build Team Dir
+    jobs:
+      - job:
+        displayName: Build Team Dir
+        steps:
+          - checkout: self
+            fetchDepth: 3
+
+          - script: |
+              git branch sandbox
+              git checkout -b 'sg_${{ parameters.SupportGroup }}'
+              git branch
+              pwd
+              id
+              bash scripts/onboard_team/create_dir_structure
+              git -c http.sslVerify=false push --set-upstream origin 'sg_${{ parameters.SupportGroup }}'
+              ls -alR teams/${SUPPORT_GROUP}
+            workingDirectory: $(Build.Repository.LocalPath)
+            displayName: "Deploy Monaco Updates"
+            env:
+              SUPPORT_GROUP: ${{ parameters.SupportGroup }}
+              REPO_BASE_DIR: $(Build.Repository.LocalPath)

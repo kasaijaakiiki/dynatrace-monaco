@@ -1,0 +1,461 @@
+{
+  "dashboardMetadata": {
+    "dashboardFilter": null,
+    "hasConsistentColors": false,
+    "name": "{{.name}}",
+    "owner": "kugonza",
+    "shared": true,
+    "tilesNameSize": null
+  },
+  "tiles": [
+    {
+      "bounds": {
+        "height": 304,
+        "left": 0,
+        "top": 0,
+        "width": 304
+      },
+      "configured": true,
+      "customName": "JVM Utilization",
+      "isAutoRefreshDisabled": false,
+      "metricExpressions": [
+        "resolution=null\u0026(builtin:tech.jvm.memory.runtime.max:splitBy(\"dt.entity.process_group_instance\"):avg:sort(value(avg,descending)):limit(20)):limit(100):names"
+      ],
+      "name": "JVM Utilization",
+      "nameSize": null,
+      "queries": [
+        {
+          "defaultValue": null,
+          "enabled": true,
+          "filterBy": {
+            "criteria": [],
+            "entityAttribute": null,
+            "filter": null,
+            "filterOperator": "AND",
+            "filterType": null,
+            "globalEntity": null,
+            "nestedFilters": [],
+            "relationship": null
+          },
+          "foldTransformation": null,
+          "generatedMetricSelector": null,
+          "id": "A",
+          "limit": null,
+          "metric": "builtin:tech.jvm.memory.runtime.max",
+          "metricSelector": null,
+          "rate": "NONE",
+          "sortBy": null,
+          "sortByDimension": null,
+          "spaceAggregation": "AVG",
+          "splitBy": [
+            "dt.entity.process_group_instance"
+          ],
+          "timeAggregation": null,
+          "timeShift": null
+        }
+      ],
+      "queriesSettings": null,
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "DATA_EXPLORER",
+      "visualConfig": {
+        "axes": {
+          "xAxis": {
+            "displayName": null,
+            "visible": true
+          },
+          "yAxes": [
+            {
+              "defaultAxis": true,
+              "displayName": null,
+              "max": "AUTO",
+              "min": "AUTO",
+              "position": "LEFT",
+              "queryIds": [
+                "A"
+              ],
+              "visible": true
+            }
+          ]
+        },
+        "global": {
+          "hasTrendline": null,
+          "hideLegend": false,
+          "seriesType": null,
+          "theme": null,
+          "threshold": null
+        },
+        "graphChartSettings": null,
+        "heatmapSettings": null,
+        "honeycombSettings": null,
+        "rules": [
+          {
+            "matcher": "A:",
+            "properties": {
+              "alias": null,
+              "color": null,
+              "seriesType": "LINE"
+            },
+            "seriesOverrides": [],
+            "unitTransform": null,
+            "valueFormat": null
+          }
+        ],
+        "singleValueSettings": null,
+        "tableSettings": null,
+        "thresholds": [],
+        "type": "GRAPH_CHART"
+      }
+    },
+    {
+      "bounds": {
+        "height": 304,
+        "left": 0,
+        "top": 304,
+        "width": 456
+      },
+      "configured": true,
+      "customName": "Database Time (Application)",
+      "isAutoRefreshDisabled": false,
+      "metricExpressions": [
+        "resolution=null\u0026(builtin:service.dbChildCallTime:splitBy(\"dt.entity.service\"):value:sort(value(sum,descending)):limit(20)):limit(100):names"
+      ],
+      "name": "Database Time (Application)",
+      "nameSize": null,
+      "queries": [
+        {
+          "defaultValue": null,
+          "enabled": true,
+          "filterBy": {
+            "criteria": [],
+            "entityAttribute": null,
+            "filter": null,
+            "filterOperator": "AND",
+            "filterType": null,
+            "globalEntity": null,
+            "nestedFilters": [],
+            "relationship": null
+          },
+          "foldTransformation": null,
+          "generatedMetricSelector": null,
+          "id": "A",
+          "limit": null,
+          "metric": "builtin:service.dbChildCallTime",
+          "metricSelector": null,
+          "rate": "NONE",
+          "sortBy": null,
+          "sortByDimension": null,
+          "spaceAggregation": "VALUE",
+          "splitBy": [
+            "dt.entity.service"
+          ],
+          "timeAggregation": null,
+          "timeShift": null
+        }
+      ],
+      "queriesSettings": null,
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "DATA_EXPLORER",
+      "visualConfig": {
+        "axes": {
+          "xAxis": {
+            "displayName": null,
+            "visible": true
+          },
+          "yAxes": [
+            {
+              "defaultAxis": true,
+              "displayName": null,
+              "max": "AUTO",
+              "min": "AUTO",
+              "position": "LEFT",
+              "queryIds": [
+                "A"
+              ],
+              "visible": true
+            }
+          ]
+        },
+        "global": {
+          "hasTrendline": null,
+          "hideLegend": false,
+          "seriesType": null,
+          "theme": null,
+          "threshold": null
+        },
+        "graphChartSettings": null,
+        "heatmapSettings": null,
+        "honeycombSettings": null,
+        "rules": [
+          {
+            "matcher": "A:",
+            "properties": {
+              "alias": null,
+              "color": null,
+              "seriesType": "LINE"
+            },
+            "seriesOverrides": [],
+            "unitTransform": null,
+            "valueFormat": null
+          }
+        ],
+        "singleValueSettings": null,
+        "tableSettings": null,
+        "thresholds": [],
+        "type": "GRAPH_CHART"
+      }
+    },
+    {
+      "bounds": {
+        "height": 304,
+        "left": 304,
+        "top": 0,
+        "width": 304
+      },
+      "configured": true,
+      "customName": "CPU Load",
+      "isAutoRefreshDisabled": false,
+      "metricExpressions": [
+        "resolution=null\u0026(builtin:tech.generic.cpu.usage:splitBy(\"dt.entity.process_group_instance\"):max:sort(value(max,descending)):limit(20)):limit(100):names"
+      ],
+      "name": "CPU Load",
+      "nameSize": null,
+      "queries": [
+        {
+          "defaultValue": null,
+          "enabled": true,
+          "filterBy": {
+            "criteria": [],
+            "entityAttribute": null,
+            "filter": null,
+            "filterOperator": "AND",
+            "filterType": null,
+            "globalEntity": null,
+            "nestedFilters": [],
+            "relationship": null
+          },
+          "foldTransformation": null,
+          "generatedMetricSelector": null,
+          "id": "A",
+          "limit": null,
+          "metric": "builtin:tech.generic.cpu.usage",
+          "metricSelector": null,
+          "rate": "NONE",
+          "sortBy": null,
+          "sortByDimension": null,
+          "spaceAggregation": "MAX",
+          "splitBy": [
+            "dt.entity.process_group_instance"
+          ],
+          "timeAggregation": null,
+          "timeShift": null
+        }
+      ],
+      "queriesSettings": null,
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "DATA_EXPLORER",
+      "visualConfig": {
+        "axes": {
+          "xAxis": {
+            "displayName": null,
+            "visible": true
+          },
+          "yAxes": [
+            {
+              "defaultAxis": true,
+              "displayName": null,
+              "max": "AUTO",
+              "min": "AUTO",
+              "position": "LEFT",
+              "queryIds": [
+                "A"
+              ],
+              "visible": true
+            }
+          ]
+        },
+        "global": {
+          "hasTrendline": null,
+          "hideLegend": false,
+          "seriesType": null,
+          "theme": null,
+          "threshold": null
+        },
+        "graphChartSettings": null,
+        "heatmapSettings": null,
+        "honeycombSettings": null,
+        "rules": [
+          {
+            "matcher": "A:",
+            "properties": {
+              "alias": null,
+              "color": null,
+              "seriesType": "LINE"
+            },
+            "seriesOverrides": [],
+            "unitTransform": null,
+            "valueFormat": null
+          }
+        ],
+        "singleValueSettings": null,
+        "tableSettings": null,
+        "thresholds": [],
+        "type": "GRAPH_CHART"
+      }
+    },
+    {
+      "bounds": {
+        "height": 304,
+        "left": 608,
+        "top": 0,
+        "width": 304
+      },
+      "configured": true,
+      "customName": "Host CPU Utilization",
+      "isAutoRefreshDisabled": false,
+      "metricExpressions": [
+        "resolution=null\u0026(builtin:host.cpu.usage:splitBy(\"dt.entity.host\"):avg:sort(value(avg,descending)):limit(20)):limit(100):names"
+      ],
+      "name": "Host CPU Utilization",
+      "nameSize": null,
+      "queries": [
+        {
+          "defaultValue": null,
+          "enabled": true,
+          "filterBy": {
+            "criteria": [],
+            "entityAttribute": null,
+            "filter": null,
+            "filterOperator": "AND",
+            "filterType": null,
+            "globalEntity": null,
+            "nestedFilters": [],
+            "relationship": null
+          },
+          "foldTransformation": null,
+          "generatedMetricSelector": null,
+          "id": "A",
+          "limit": null,
+          "metric": "builtin:host.cpu.usage",
+          "metricSelector": null,
+          "rate": "NONE",
+          "sortBy": null,
+          "sortByDimension": null,
+          "spaceAggregation": "AVG",
+          "splitBy": [
+            "dt.entity.host"
+          ],
+          "timeAggregation": null,
+          "timeShift": null
+        }
+      ],
+      "queriesSettings": null,
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "DATA_EXPLORER",
+      "visualConfig": {
+        "axes": {
+          "xAxis": {
+            "displayName": null,
+            "visible": true
+          },
+          "yAxes": [
+            {
+              "defaultAxis": true,
+              "displayName": null,
+              "max": "AUTO",
+              "min": "AUTO",
+              "position": "LEFT",
+              "queryIds": [
+                "A"
+              ],
+              "visible": true
+            }
+          ]
+        },
+        "global": {
+          "hasTrendline": null,
+          "hideLegend": false,
+          "seriesType": null,
+          "theme": null,
+          "threshold": null
+        },
+        "graphChartSettings": null,
+        "heatmapSettings": null,
+        "honeycombSettings": null,
+        "rules": [
+          {
+            "matcher": "A:",
+            "properties": {
+              "alias": null,
+              "color": null,
+              "seriesType": "LINE"
+            },
+            "seriesOverrides": [],
+            "unitTransform": null,
+            "valueFormat": null
+          }
+        ],
+        "singleValueSettings": null,
+        "tableSettings": null,
+        "thresholds": [],
+        "type": "GRAPH_CHART"
+      }
+    },
+    {
+      "bounds": {
+        "height": 304,
+        "left": 456,
+        "top": 304,
+        "width": 456
+      },
+      "configured": true,
+      "customName": "Exception Count",
+      "isAutoRefreshDisabled": false,
+      "metricExpressions": [],
+      "name": "Exception Count",
+      "nameSize": null,
+      "queries": [],
+      "queriesSettings": null,
+      "tileFilter": {
+        "managementZone": null,
+        "timeframe": null
+      },
+      "tileType": "DATA_EXPLORER",
+      "visualConfig": {
+        "axes": {
+          "xAxis": {
+            "displayName": null,
+            "visible": true
+          },
+          "yAxes": []
+        },
+        "global": {
+          "hasTrendline": null,
+          "hideLegend": false,
+          "seriesType": null,
+          "theme": null,
+          "threshold": null
+        },
+        "graphChartSettings": null,
+        "heatmapSettings": null,
+        "honeycombSettings": null,
+        "rules": [],
+        "singleValueSettings": null,
+        "tableSettings": null,
+        "thresholds": [],
+        "type": "GRAPH_CHART"
+      }
+    }
+  ]
+}

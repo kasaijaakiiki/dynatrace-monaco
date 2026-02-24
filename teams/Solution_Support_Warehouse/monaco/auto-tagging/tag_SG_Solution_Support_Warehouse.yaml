@@ -1,0 +1,52 @@
+configs:
+  - id: autoTag_SG_Solution_Support_Warehouse
+    type:
+      settings:
+        schema: builtin:tags.auto-tagging
+        scope: environment
+    config:
+      name: SG_Solution_Support_Warehouse
+      template: "../templates/builtin_tags.auto-tagging.go.tmpl"
+      skip: false
+      parameters:
+        description: "Solution_Support_Warehouse Support Group"
+        rules:
+          type: value
+          value:
+            - valueNormalization: "Leave text as-is"
+              type: "ME"
+              entityType: "HOST"
+              hostToPGPropagation: false
+              enabled: true
+              conditions:
+                - key: "HOST_CUSTOM_METADATA"
+                  dynamicKeySource: "ENVIRONMENT"
+                  dynamicKey: "SupportGroup"
+                  operator: "EQUALS"
+                  stringValue: "Solution_Support_Warehouse"
+                  caseSensitive: true
+
+            - valueNormalization: "Leave text as-is"
+              type: "ME"
+              entityType: "PROCESS_GROUP"
+              pgToHostPropagation: false
+              pgToServicePropagation: true
+              enabled: true
+              conditions:
+                - key: "HOST_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "SG_Solution_Support_Warehouse"
+
+    environmentOverrides:
+      - environment: sandbox
+        override:
+          skip: false
+      - environment: development
+        override:
+          skip: false
+      - environment: nonproduction
+        override:
+          skip: false
+      - environment: production
+        override:
+          skip: false

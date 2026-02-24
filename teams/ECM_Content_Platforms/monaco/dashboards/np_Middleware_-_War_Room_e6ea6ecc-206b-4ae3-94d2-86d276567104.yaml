@@ -1,0 +1,21 @@
+configs:
+  - id: e6ea6ecc-206b-4ae3-94d2-86d276567104
+    config:
+      name: Middleware - War Room
+      template: np_Middleware_-_War_Room_e6ea6ecc-206b-4ae3-94d2-86d276567104.json
+      skip: false
+    type:
+      api: dashboard
+    environmentOverrides:
+      - environment: sandbox
+        override:
+          skip: true
+      - environment: development
+        override:
+          skip: false
+      - environment: nonproduction
+        override:
+          skip: false
+      - environment: production
+        override:
+          skip: true

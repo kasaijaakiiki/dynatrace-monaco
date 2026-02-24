@@ -1,0 +1,11 @@
+---
+DynatraceEnvironment: nonproduction
+Defaults:
+  SupportGroup: Server_Hardware_Engineering
+  ApplicationName: IBM_VIOS
+  FunctionalArea: NP
+  LogicalEnvironment: SPT
+  FunctionalRole: VIOS
+Hosts:
+  vio10aixd9a: ""
+  vio10aixd9b: ""

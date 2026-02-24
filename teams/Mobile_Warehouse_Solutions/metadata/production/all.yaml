@@ -1,0 +1,12 @@
+---
+DynatraceEnvironment: production
+Defaults:
+  SupportGroup: Mobile_Warehouse_Solutions
+  ApplicationName: Default
+  FunctionalArea: Default
+  FunctionalRole: Default
+  LogicalEnvironment: PRD
+Hosts:
+  WAPUPS01094P04.corp.kugonza.com: ""
+  WAPUPS01094P05.corp.kugonza.com: ""
+  WAPUPS01094P06.corp.kugonza.com: ""

@@ -1,0 +1,65 @@
+configs:
+  - id: autoTag_EcommerceServiceCallGroup
+    type:
+      settings:
+        schema: builtin:tags.auto-tagging
+        scope: environment
+    config:
+      name: EcommerceServiceCallGroup
+      template: "../templates/builtin_tags.auto-tagging.go.tmpl"
+      skip: false
+      parameters:
+        description: "Ecommerce Service Call Group"
+        rules:
+          type: value
+          value:
+            - valueNormalization: "Leave text as-is"
+              valueFormat: "DataPowerEndpoint"
+              type: "ME"
+              entityType: "SERVICE"
+              serviceToHostPropagation: false
+              serviceToPGPropagation: false
+              enabled: true
+              conditions:
+                - key: "SERVICE_DETECTED_NAME"
+                  operator: "REGEX_MATCHES"
+                  stringValue: "[Rr]estInventory|[Rr]estShipment|[Rr]estOrders"
+                  caseSensitive: true
+            - valueNormalization: "Leave text as-is"
+              valueFormat: "Internal_SOAP"
+              type: "ME"
+              entityType: "SERVICE"
+              serviceToHostPropagation: false
+              serviceToPGPropagation: false
+              enabled: true
+              conditions:
+                - key: "SERVICE_NAME"
+                  operator: "REGEX_MATCHES"
+                  stringValue: "FeeWS:|ShippingCalcWS:|OrderStatusWS:|Rest:90"
+                  caseSensitive: true
+            - valueNormalization: "Leave text as-is"
+              valueFormat: "External_Service"
+              type: "ME"
+              entityType: "SERVICE"
+              serviceToHostPropagation: false
+              serviceToPGPropagation: false
+              enabled: true
+              conditions:
+                - key: "SERVICE_NAME"
+                  operator: "REGEX_MATCHES"
+                  stringValue: "michelinb2b\\\\.com|ups\\\\.com"
+                  caseSensitive: true
+
+    environmentOverrides:
+      - environment: sandbox
+        override:
+          skip: false
+      - environment: development
+        override:
+          skip: false
+      - environment: nonproduction
+        override:
+          skip: false
+      - environment: production
+        override:
+          skip: false

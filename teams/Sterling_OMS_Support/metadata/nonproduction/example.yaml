@@ -1,0 +1,59 @@
+---
+# Dynatrace environment
+# Valid Values: sandbox, development, nonproducton, production
+DynatraceEnvironment: nonproduction
+
+Defaults:
+  # Support group name
+  # - Mixed case
+  # - No special characters
+  # - Spaces replaces with underscores
+  # - Support group maps to a CARTS incident queue
+  #
+  # e.g. Enterprise_Monitoring
+  #
+  SupportGroup: Sterling_OMS_Support
+
+  # Name of the applicaton
+  # - Mixed case
+  # - No special characters
+  # - Spaces replaces with underscores
+  #
+  # e.g. Dynatrace
+  #
+  ApplicationName: Application_Name_Here
+
+  # This is used to designate a specific instance of an application. This could be as simple as
+  # Something like "Prod" if you only have one instance or any other dsignation to make an application
+  # instance unique.
+  # - Mixed case
+  # - No special characters
+  # - Spaces replaces with underscores
+  #
+  # e.g. Dev
+  # e.g. Instance_Name
+  #
+  FunctionalArea: Functional_Area_Here
+
+  # This is used to designate teh role of the server for the application
+  # - Mixed case
+  # - No special characters
+  # - Spaces replaces with underscores
+  #
+  # e.g. Web_Server
+  # e.g. Gateway
+  # e.g. Queue_Manager
+  #
+  FunctionalRole: Functional_Role_Here
+
+  # This is the logical environment. 
+  # Valid values are: PRD, SPT, QAT, ADT, SBZ
+  #
+  LogicalEnvironment: QAT
+
+Hosts:
+  # Host with no overide from defined defaults
+  example001.np.kugonza.com: ""
+  # Host with overide from defined defaults
+  example002.np.kugonza.com:
+    FunctionalRole: Functional_Role

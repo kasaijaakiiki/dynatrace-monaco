@@ -1,0 +1,63 @@
+configs:
+  - id: mz_SG_IBM_kugonza_OMS_OCP_DevSecOps
+    type:
+      settings:
+        schema: builtin:management-zones
+        scope: environment
+    config:
+      name: "IBM_kugonza_OMS_OCP_DevSecOps"
+      template: "../templates/builtin_management-zones.go.tmpl"
+      skip: false
+      parameters:
+        description: "IBM_kugonza_OMS_OCP_DevSecOps Support Group"
+        rules:
+          type: value
+          value:
+            - enabled: true
+              type: ME
+              entityType: "BROWSER_MONITOR"
+              conditions:
+                - key: "BROWSER_MONITOR_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "SG_IBM_kugonza_OMS_OCP_DevSecOps"
+
+            - enabled: true
+              type: ME
+              entityType: "HTTP_MONITOR"
+              conditions:
+                - key: "HTTP_MONITOR_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "SG_IBM_kugonza_OMS_OCP_DevSecOps"
+
+            - enabled: true
+              type: ME
+              entityType: "PROCESS_GROUP"
+              conditions:
+                - key: "HOST_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "SG_IBM_kugonza_OMS_OCP_DevSecOps"
+              pgToHostPropagation: true
+              pgToServicePropagation: true
+
+            - enabled: true
+              type: ME
+              entityType: "HOST"
+              conditions:
+                - key: "HOST_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "SG_IBM_kugonza_OMS_OCP_DevSecOps"
+              hostToPGPropagation: true
+
+    environmentOverrides:
+      - environment: sandbox
+        override:
+          skip: false
+      - environment: development
+        override:
+          skip: false
+      - environment: nonproduction
+        override:
+          skip: false
+      - environment: production
+        override:
+          skip: false

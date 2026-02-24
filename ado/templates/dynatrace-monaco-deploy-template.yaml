@@ -1,0 +1,70 @@
+parameters:
+  - name: dynatraceEnvironment
+    type: string
+    default: "none"
+  - name: validBranches
+    type: object
+    default:
+      - sandbox
+      - development
+      - nonproduction
+      - production
+
+stages:
+  - stage: DeployMonacoUpdates_${{ parameters.dynatraceEnvironment }}
+    displayName: Deploy Monaco Updates (${{ parameters.dynatraceEnvironment }})
+    jobs:
+      - job:
+        displayName: Deploy Monaco Updates (${{ parameters.dynatraceEnvironment }})
+        steps:
+          - checkout: self
+            fetchDepth: 3
+
+          - script: |
+              echo "parameters.dynatraceEnvironment=${{ parameters.dynatraceEnvironment }}"
+              echo "Build.SourceBranchName=$(Build.SourceBranchName)"
+              echo "Changes sent ($(Build.SourceVersion)):"
+              #echo git diff-tree --no-commit-id --name-only -r -m $(Build.SourceVersion)
+              #git diff-tree --no-commit-id --name-only -r -m $(Build.SourceVersion)
+              echo git --no-pager diff --name-only $(Build.SourceVersion)^ $(Build.SourceVersion)
+              git --no-pager diff --name-only $(Build.SourceVersion)^ $(Build.SourceVersion)
+              echo "Detecting updates to process"
+              #git diff-tree --no-commit-id --name-only -r -m $(Build.SourceVersion) |\
+              git --no-pager diff --name-only $(Build.SourceVersion)^ $(Build.SourceVersion) |\
+              egrep '^teams/[^\/]+/monaco/.*/' |\
+              cut -d'/' -f1-3 | sort | uniq |\
+              tee $(Build.StagingDirectory)/changes.dat;
+              echo -n "Updated paths detected: "
+              cat $(Build.StagingDirectory)/changes.dat | wc -l
+            workingDirectory: $(Build.Repository.LocalPath)
+            displayName: "Build Monaco Change List"
+
+          - script: |
+              for path in `cat $(Build.StagingDirectory)/changes.dat`;
+              do
+                echo "Updating $(Build.Repository.LocalPath)/$path..."
+                cd $(Build.Repository.LocalPath)/$path
+                $(Build.Repository.LocalPath)/cli/monaco deploy -d -e ${{ parameters.dynatraceEnvironment }} manifest.yaml -v;
+              done
+            workingDirectory: $(Build.Repository.LocalPath)
+            displayName: "Deploy Monaco Updates (Dry Run) (${{ parameters.dynatraceEnvironment }})"
+            env:
+              DT_API_TOKEN_sandbox: $(DT_API_TOKEN_sandbox)
+              DT_API_TOKEN_development: $(DT_API_TOKEN_development)
+              DT_API_TOKEN_nonproduction: $(DT_API_TOKEN_nonproduction)
+              DT_API_TOKEN_production: $(DT_API_TOKEN_production)
+
+          - script: |
+              for path in `cat $(Build.StagingDirectory)/changes.dat`;
+              do
+                echo "Updating $(Build.Repository.LocalPath)/$path..."
+                cd $(Build.Repository.LocalPath)/$path
+                $(Build.Repository.LocalPath)/cli/monaco deploy -e ${{ parameters.dynatraceEnvironment }} manifest.yaml -v;
+              done
+            workingDirectory: $(Build.Repository.LocalPath)
+            displayName: "Deploy Monaco Updates (${{ parameters.dynatraceEnvironment }})"
+            env:
+              DT_API_TOKEN_sandbox: $(DT_API_TOKEN_sandbox)
+              DT_API_TOKEN_development: $(DT_API_TOKEN_development)
+              DT_API_TOKEN_nonproduction: $(DT_API_TOKEN_nonproduction)
+              DT_API_TOKEN_production: $(DT_API_TOKEN_production)

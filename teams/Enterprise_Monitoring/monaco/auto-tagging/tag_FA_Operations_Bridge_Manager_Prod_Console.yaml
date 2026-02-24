@@ -1,0 +1,58 @@
+configs:
+  - id: autoTag_FA_Operations_Bridge_Manager_Console_Prod
+    type:
+      settings:
+        schema: builtin:tags.auto-tagging
+        scope: environment
+    config:
+      name: FA_Operations_Bridge_Manager_Console_Prod
+      template: "../templates/builtin_tags.auto-tagging.go.tmpl"
+      skip: false
+      parameters:
+        description: "Application Name"
+        rules:
+          type: value
+          value:
+            - valueNormalization: "Leave text as-is"
+              type: "ME"
+              entityType: "HOST"
+              hostToPGPropagation: false
+              enabled: true
+              conditions:
+                - key: "HOST_CUSTOM_METADATA"
+                  dynamicKeySource: "ENVIRONMENT"
+                  dynamicKey: "ApplicationName"
+                  operator: "EQUALS"
+                  stringValue: "Operations_Bridge_Manager"
+                  caseSensitive: true
+                - key: "HOST_CUSTOM_METADATA"
+                  dynamicKeySource: "ENVIRONMENT"
+                  dynamicKey: "FunctionalArea"
+                  operator: "EQUALS"
+                  stringValue: "Console_Prod"
+                  caseSensitive: true
+
+            - valueNormalization: "Leave text as-is"
+              type: "ME"
+              entityType: "PROCESS_GROUP"
+              pgToHostPropagation: false
+              pgToServicePropagation: true
+              enabled: true
+              conditions:
+                - key: "HOST_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "FA_Operations_Bridge_Manager_Console_Prod"
+
+    environmentOverrides:
+      - environment: sandbox
+        override:
+          skip: false
+      - environment: development
+        override:
+          skip: true
+      - environment: nonproduction
+        override:
+          skip: true
+      - environment: production
+        override:
+          skip: false

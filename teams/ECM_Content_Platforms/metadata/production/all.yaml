@@ -1,0 +1,44 @@
+---
+DynatraceEnvironment: production
+Defaults:
+  SupportGroup: ECM_Content_Platforms
+  ApplicationName: Enterprise_Content_Management
+  FunctionalArea: PRD
+  LogicalEnvironment: PRD
+Hosts:
+  lapecm01094p01-p2.corp.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094p02-p2.corp.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094p03-p2.corp.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094p04-p2.corp.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094p25.corp.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094p26.corp.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094p27.corp.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094p28.corp.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094p31.corp.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094p32.corp.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094p33.corp.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094p34.corp.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094p35.corp.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094p36.corp.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094p37.corp.kugonza.com:
+    FunctionalRole: WAS
+  lapecm01094p38.corp.kugonza.com:
+    FunctionalRole: WAS
+  ldmecm01094p01-p2.corp.kugonza.com:
+    FunctionalRole: DMGR
+  ldmecm01094p02.corp.kugonza.com:
+    FunctionalRole: DMGR

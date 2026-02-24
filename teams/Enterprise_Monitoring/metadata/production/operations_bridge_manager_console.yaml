@@ -1,0 +1,13 @@
+---
+DynatraceEnvironment: production
+Defaults:
+    SupportGroup: Enterprise_Monitoring
+    ApplicationName: Operations_Bridge_Manager
+    FunctionalArea: Console_Prod
+    FunctionalRole: Gateway
+    LogicalEnvironment: PRD
+Hosts:
+    lmnomg01094p01.corp.kugonza.com: ""
+    lmnomg01094p02.corp.kugonza.com: ""
+    lmnomg01094p03.corp.kugonza.com: ""
+    lmnomg01094p04.corp.kugonza.com: ""

@@ -1,0 +1,156 @@
+{
+  "lmndgcause2d10.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Dev",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmndgcause2d11.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Dev",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmndgcausw2d10.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Dev",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmndgcausw2d11.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Dev",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmndgcause2d00.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Dev",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmndgcause2d01.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Dev",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmndgcausw2d00.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Dev",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmndgcausw2d01.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Dev",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmndgc01094d00.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Dev",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmndgc01094d01.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Dev",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmndgs01094d00.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Dev",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmndgs01094d01.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Dev",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmndgs01094d02.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Dev",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmndgs01094d03.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Dev",
+    "FunctionalRole": "ActiveGate",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmndap01094d00.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Dev",
+    "FunctionalRole": "ActiveGate_Proxy",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmndap01094d01.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Dynatrace",
+    "FunctionalArea": "Dev",
+    "FunctionalRole": "ActiveGate_Proxy",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmnomg01094d01.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Operations_Bridge_Manager",
+    "FunctionalArea": "Console_Dev",
+    "FunctionalRole": "Gateway",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmnomg01094d02.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Operations_Bridge_Manager",
+    "FunctionalArea": "Console_Dev",
+    "FunctionalRole": "Gateway",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmnomg01094d03.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Operations_Bridge_Manager",
+    "FunctionalArea": "Console_Dev",
+    "FunctionalRole": "Gateway",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmnomg01094d04.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Operations_Bridge_Manager",
+    "FunctionalArea": "Console_Dev",
+    "FunctionalRole": "Gateway",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmnomg01094d11.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Operations_Bridge_Manager",
+    "FunctionalArea": "Mgr_Dev",
+    "FunctionalRole": "Gateway",
+    "LogicalEnvironment": "ADT"
+  },
+  "lmnomg01094d12.np.kugonza.com": {
+    "SupportGroup": "Enterprise_Monitoring",
+    "ApplicationName": "Operations_Bridge_Manager",
+    "FunctionalArea": "Mgr_Dev",
+    "FunctionalRole": "Gateway",
+    "LogicalEnvironment": "ADT"
+  }
+}

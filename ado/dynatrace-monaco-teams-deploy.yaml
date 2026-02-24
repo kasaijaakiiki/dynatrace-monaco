@@ -1,0 +1,36 @@
+####
+# Pipeline      : dynatrace-monaco-deploy
+# Description   :
+# Author        : Akiiki Kugonza
+# Creation Date : 5/15/2023
+# Last Modified : 12/13/2023
+# History       :
+# 20230515 - Initial version for testing ADO deployments. -KUG
+####
+name: dynatrace-monaco-teams-deploy
+
+trigger:
+  branches:
+    include:
+      - main
+
+  paths:
+    include:
+      - teams/*/monaco/*
+
+pr: none
+
+variables:
+  - group: "Dynatrace-Monaco"
+
+pool:
+  name: shared-ubuntu-pd-vmss
+
+stages:
+  - template: ./templates/dynatrace-monaco-deploy-template.yaml
+    parameters:
+      dynatraceEnvironment: nonproduction
+
+  - template: ./templates/dynatrace-monaco-deploy-template.yaml
+    parameters:
+      dynatraceEnvironment: production

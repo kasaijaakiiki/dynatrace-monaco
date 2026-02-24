@@ -1,0 +1,85 @@
+#!/bin/bash
+
+#SUPPORT_GROUP=Test_Team
+#REPO_BASE_DIR=/home/khoffma/dynatrace-monaco
+
+###
+# Check for passed env vars
+if [ -z "${SUPPORT_GROUP}" ]
+then
+   echo "Fatal Error: Support group name must be specificed in the enviroment variable SUPPORT_GROUP"
+   exit 1
+fi
+
+if [ -z "${REPO_BASE_DIR}" ]
+then
+   echo "Fatal Error: The repo base directory must be specificed in the enviroment variable REPO_BASE_DIR"
+   exit 1
+fi
+
+###
+# Built from passed env vars
+TEAM_BASE_DIR=${REPO_BASE_DIR}/teams
+SUPPORT_GROUP_DIR=${TEAM_BASE_DIR}/${SUPPORT_GROUP}
+SUPPORT_GROUP_FILE_TEMPLATES=${REPO_BASE_DIR}/scripts/onboard_team/templates
+
+###
+# Some basic validation
+if [ ! -d "${TEAM_BASE_DIR}" ]
+then
+   echo "Fatal Error: The team base directory must exist and be writable in the repo dir. (${TEAM_BASE_DIR})"
+   exit 1
+fi
+
+if [ -d "${SUPPORT_GROUP_DIR}" ]
+then
+   echo "Fatal Error: The support group directory already exists. (${SUPPORT_GROUP_DIR})"
+   exit 1
+fi
+
+###
+# Create dir structure
+mkdir ${SUPPORT_GROUP_DIR} \
+      ${SUPPORT_GROUP_DIR}/metadata \
+      ${SUPPORT_GROUP_DIR}/metadata/nonproduction \
+      ${SUPPORT_GROUP_DIR}/metadata/production \
+      ${SUPPORT_GROUP_DIR}/monaco \
+      ${SUPPORT_GROUP_DIR}/monaco/management-zones \
+      ${SUPPORT_GROUP_DIR}/monaco/auto-tagging
+
+###
+# Create the templates symbolic link
+ln -s ../../../templates ${SUPPORT_GROUP_DIR}/monaco/templates
+
+###
+# Create monaco manifest file
+cat ${SUPPORT_GROUP_FILE_TEMPLATES}/manifest.yaml.j2 \
+  | sed "s/{ { SupportGroup } }/${SUPPORT_GROUP}/g" \
+  >> ${SUPPORT_GROUP_DIR}/monaco/manifest.yaml
+
+###
+# Create default support group management zone
+cat ${SUPPORT_GROUP_FILE_TEMPLATES}/mz_SG_SupportGroup.yaml.j2 \
+  | sed "s/{ { SupportGroup } }/${SUPPORT_GROUP}/g" \
+  >> ${SUPPORT_GROUP_DIR}/monaco/management-zones/mz_SG_${SUPPORT_GROUP}.yaml
+
+###
+# Create default support group auto tagging rule
+cat ${SUPPORT_GROUP_FILE_TEMPLATES}/tag_SG_SupportGroup.yaml.j2 \
+  | sed "s/{ { SupportGroup } }/${SUPPORT_GROUP}/g" \
+  >> ${SUPPORT_GROUP_DIR}/monaco/auto-tagging/tag_SG_${SUPPORT_GROUP}.yaml
+
+###
+# Create example meatadata files
+cat ${SUPPORT_GROUP_FILE_TEMPLATES}/metadata_example.yaml.j2 \
+  | sed "s/{ { SupportGroup } }/${SUPPORT_GROUP}/g" \
+  | sed "s/{ { DynatraceEnvironment } }/nonproduction/g" \
+  | sed "s/{ { LogicalEnvironment } }/QAT/g" \
+  >> ${SUPPORT_GROUP_DIR}/metadata/nonproduction/example.yaml
+
+cat ${SUPPORT_GROUP_FILE_TEMPLATES}/metadata_example.yaml.j2 \
+  | sed "s/{ { SupportGroup } }/${SUPPORT_GROUP}/g" \
+  | sed "s/{ { DynatraceEnvironment } }/production/g" \
+  | sed "s/{ { LogicalEnvironment } }/PRD/g" \
+  >> ${SUPPORT_GROUP_DIR}/metadata/production/example.yaml
+

@@ -1,0 +1,63 @@
+configs:
+  - id: mz_LE_OpenText_ALM_Prod
+    type:
+      settings:
+        schema: builtin:management-zones
+        scope: environment
+    config:
+      name: "OpenText_ALM: Prod"
+      template: "../templates/builtin_management-zones.go.tmpl"
+      skip: false
+      parameters:
+        description: "OpenText_ALM Prod"
+        rules:
+          type: value
+          value:
+            - enabled: true
+              type: ME
+              entityType: "BROWSER_MONITOR"
+              conditions:
+                - key: "BROWSER_MONITOR_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "FA_OpenText_ALM_Prod"
+
+            - enabled: true
+              type: ME
+              entityType: "HTTP_MONITOR"
+              conditions:
+                - key: "HTTP_MONITOR_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "FA_OpenText_ALM_Prod"
+
+            - enabled: true
+              type: ME
+              entityType: "PROCESS_GROUP"
+              conditions:
+                - key: "HOST_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "FA_OpenText_ALM_Prod"
+              pgToHostPropagation: true
+              pgToServicePropagation: true
+
+            - enabled: true
+              type: ME
+              entityType: "HOST"
+              conditions:
+                - key: "HOST_TAGS"
+                  operator: "TAG_KEY_EQUALS"
+                  tag: "FA_OpenText_ALM_Prod"
+              hostToPGPropagation: true
+
+    environmentOverrides:
+      - environment: sandbox
+        override:
+          skip: true
+      - environment: development
+        override:
+          skip: false
+      - environment: nonproduction
+        override:
+          skip: true
+      - environment: production
+        override:
+          skip: false

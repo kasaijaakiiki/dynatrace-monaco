@@ -1,0 +1,13 @@
+---
+DynatraceEnvironment: nonproduction
+Defaults:
+    SupportGroup: Enterprise_Monitoring
+    ApplicationName: Operations_Bridge_Manager
+    FunctionalArea: Console_NP
+    FunctionalRole: Gateway
+    LogicalEnvironment: QAT
+Hosts:
+    lmnomg01094n01.np.kugonza.com: ""
+    lmnomg01094n02.np.kugonza.com: ""
+    lmnomg01094n03.np.kugonza.com: ""
+    lmnomg01094n04.np.kugonza.com: ""
